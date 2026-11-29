@@ -1,0 +1,10 @@
+{
+  "servers": {
+    "scm-agent-skills": {
+      "type": "stdio",
+      "command": "python3",
+      "args": ["/ABSOLUTE/PATH/TO/scm-agent-skills/scm-connectors/server/scm_mcp_server.py"],
+      "env": { "SCM_DATA_DIR": "/ABSOLUTE/PATH/TO/scm-agent-skills/scm-connectors/data" }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "scm-warehousing",
+  "version": "1.0.0",
+  "description": "Receiving and putaway, cycle counts, wave planning and returns disposition.",
+  "author": {
+    "name": "Sandeep Kumar M",
+    "url": "https://github.com/sandeep9889123"
+  },
+  "homepage": "https://github.com/sandeep9889123/scm-agent-skills/tree/main/scm-warehousing",
+  "repository": "https://github.com/sandeep9889123/scm-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "supply-chain",
+    "scm",
+    "warehousing",
+    "wms",
+    "cycle-count",
+    "returns"
+  ]
+}

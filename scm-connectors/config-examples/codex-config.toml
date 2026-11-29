@@ -1,0 +1,7 @@
+# Add to ~/.codex/config.toml
+[mcp_servers.scm-agent-skills]
+command = "python3"
+args = ["/ABSOLUTE/PATH/TO/scm-agent-skills/scm-connectors/server/scm_mcp_server.py"]
+
+[mcp_servers.scm-agent-skills.env]
+SCM_DATA_DIR = "/ABSOLUTE/PATH/TO/scm-agent-skills/scm-connectors/data"

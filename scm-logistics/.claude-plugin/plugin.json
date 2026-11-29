@@ -1,0 +1,20 @@
+{
+  "name": "scm-logistics",
+  "version": "1.0.0",
+  "description": "Carrier selection, freight audit, shipment exceptions, customs pre-checks and order exception handling.",
+  "author": {
+    "name": "Sandeep Kumar M",
+    "url": "https://github.com/sandeep9889123"
+  },
+  "homepage": "https://github.com/sandeep9889123/scm-agent-skills/tree/main/scm-logistics",
+  "repository": "https://github.com/sandeep9889123/scm-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "supply-chain",
+    "scm",
+    "logistics",
+    "transportation",
+    "freight-audit",
+    "control-tower"
+  ]
+}

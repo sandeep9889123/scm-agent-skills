@@ -1,0 +1,2 @@
+# The only dependency of the local connector. Open source (MIT), free.
+mcp>=1.9

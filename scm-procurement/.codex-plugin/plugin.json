@@ -1,0 +1,31 @@
+{
+  "name": "scm-procurement",
+  "version": "1.0.0",
+  "description": "Spend analysis, should-cost and TCO, sourcing events, supplier onboarding, scorecards, P2P compliance and three-way match.",
+  "author": {
+    "name": "Sandeep Kumar M",
+    "url": "https://github.com/sandeep9889123"
+  },
+  "homepage": "https://github.com/sandeep9889123/scm-agent-skills/tree/main/scm-procurement",
+  "repository": "https://github.com/sandeep9889123/scm-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "supply-chain",
+    "scm",
+    "procurement",
+    "sourcing",
+    "spend-analysis",
+    "p2p"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "SCM Procurement",
+    "shortDescription": "Spend analysis, should-cost and TCO, sourcing events, supplier onboarding, score",
+    "longDescription": "Spend analysis, should-cost and TCO, sourcing events, supplier onboarding, scorecards, P2P compliance and three-way match.",
+    "developerName": "Sandeep Kumar M",
+    "category": "Business & Operations",
+    "defaultPrompt": [
+      "Use the spend-analysis skill on this data."
+    ]
+  }
+}

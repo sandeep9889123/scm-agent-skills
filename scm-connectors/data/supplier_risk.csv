@@ -1,0 +1,31 @@
+supplier,category,annual_spend,single_source,country_risk,financial_risk,otif_pct,cyber_risk,esg_issue,alt_suppliers_qualified
+Acme Steel,Raw materials,184862,no,3,5,84,1,no,1
+Nordic Metals,Electronics,442152,no,1,2,91,1,no,1
+Delta Resins,Raw materials,237172,yes,2,1,78,5,no,0
+Polychem,Packaging,365214,yes,2,1,78,5,no,0
+ChipCore,Packaging,111930,no,2,1,88,5,no,3
+BoxCo,Electronics,531030,no,4,3,99,5,no,2
+PackRight,MRO,522041,yes,5,2,88,1,no,0
+LabelHub,Software,576446,yes,1,5,84,3,no,0
+BearingWorld,Raw materials,529901,no,5,4,99,1,no,1
+ValveDirect,Logistics,179343,no,4,3,94,3,no,3
+ToolMart,Logistics,1113629,no,1,3,78,2,yes,3
+TechSource,Packaging,359173,no,2,4,84,5,no,0
+CloudNine,Raw materials,639152,yes,1,4,91,5,yes,0
+Smith Advisory,MRO,151484,yes,1,3,88,3,no,0
+CleanPro,Raw materials,5865675,no,1,2,78,1,yes,2
+FastFreight,Packaging,320689,no,4,3,91,3,no,2
+RoadLink,Electronics,301916,no,2,2,88,4,no,1
+QuickShip,Electronics,208011,no,1,1,94,1,no,0
+Event Masters,Software,1362476,yes,1,4,91,3,no,0
+Grand Hotel,Logistics,470380,yes,5,1,99,3,no,0
+Alpha Components,Raw materials,850205,yes,2,5,78,4,no,0
+Beta Castings,Raw materials,267047,no,1,3,88,5,no,3
+Gamma Plastics,Electronics,827321,no,2,1,78,5,no,2
+Epsilon Supplies,Software,476792,no,4,4,94,3,no,1
+Orion Chemicals,Logistics,4393044,yes,2,5,91,2,no,3
+Vega Electronics,Electronics,389503,no,3,5,78,5,no,1
+Atlas Fasteners,Software,423241,no,3,4,91,4,no,2
+Summit Packaging,Logistics,134643,no,4,4,78,3,yes,2
+Harbor Logistics,Software,1601128,no,1,5,99,3,no,2
+Pioneer Tools,Packaging,647407,yes,5,3,97,5,no,3

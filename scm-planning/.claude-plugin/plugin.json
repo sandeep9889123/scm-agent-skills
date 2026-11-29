@@ -1,0 +1,20 @@
+{
+  "name": "scm-planning",
+  "version": "1.0.0",
+  "description": "Demand forecasting, forecast value added, inventory policy and S&OP consensus planning.",
+  "author": {
+    "name": "Sandeep Kumar M",
+    "url": "https://github.com/sandeep9889123"
+  },
+  "homepage": "https://github.com/sandeep9889123/scm-agent-skills/tree/main/scm-planning",
+  "repository": "https://github.com/sandeep9889123/scm-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "supply-chain",
+    "scm",
+    "demand-planning",
+    "forecasting",
+    "inventory",
+    "s-and-op"
+  ]
+}

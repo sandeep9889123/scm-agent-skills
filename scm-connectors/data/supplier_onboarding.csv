@@ -1,0 +1,6 @@
+supplier,tier,tax_id,bank_verified,sanctions_screened,sanctions_hit,adverse_media,questionnaire_pct,certificate_expiry,insurance_expiry,financial_score,security_assessment,data_access
+Alpha Components,critical,TX-1001,yes,yes,no,none,100,2027-06-30,2027-03-31,4,pass,yes
+Beta Logistics,high,TX-1002,no,yes,no,minor,85,2026-12-15,2027-01-31,3,pending,no
+Gamma Trading,standard,,yes,no,no,none,60,,2027-05-01,2,pending,no
+Delta Chemicals,critical,TX-1004,yes,yes,yes,major,100,2027-09-30,2027-09-30,4,pass,no
+Epsilon IT Services,high,TX-1005,yes,yes,no,none,100,2027-02-28,2026-12-20,3,fail,yes

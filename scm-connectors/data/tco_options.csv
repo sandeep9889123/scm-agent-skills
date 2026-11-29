@@ -1,0 +1,4 @@
+option,unit_price,annual_volume,freight_per_unit,duty_pct,lead_time_days,holding_rate,defect_rate,cost_per_defect
+Domestic supplier,34.00,20000,0.60,0,14,0.22,0.004,120
+Nearshore supplier,30.50,20000,1.40,0.025,30,0.22,0.008,120
+Offshore supplier,26.80,20000,2.60,0.065,65,0.22,0.030,120

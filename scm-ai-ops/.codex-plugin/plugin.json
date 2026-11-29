@@ -1,0 +1,31 @@
+{
+  "name": "scm-ai-ops",
+  "version": "1.0.0",
+  "description": "AI opportunity scans, KPI reporting, agent and multi-agent design, evaluation and ROI, and the control tower workflow.",
+  "author": {
+    "name": "Sandeep Kumar M",
+    "url": "https://github.com/sandeep9889123"
+  },
+  "homepage": "https://github.com/sandeep9889123/scm-agent-skills/tree/main/scm-ai-ops",
+  "repository": "https://github.com/sandeep9889123/scm-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "supply-chain",
+    "scm",
+    "ai-strategy",
+    "agents",
+    "evaluation",
+    "kpi"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "SCM AI Ops",
+    "shortDescription": "AI opportunity scans, KPI reporting, agent and multi-agent design, evaluation an",
+    "longDescription": "AI opportunity scans, KPI reporting, agent and multi-agent design, evaluation and ROI, and the control tower workflow.",
+    "developerName": "Sandeep Kumar M",
+    "category": "Business & Operations",
+    "defaultPrompt": [
+      "Use the scm-ai-opportunity-scan skill on this data."
+    ]
+  }
+}

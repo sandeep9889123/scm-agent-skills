@@ -1,0 +1,7 @@
+shipment_id,line,hs_code,description,origin_country,destination_country,incoterm,declared_value,currency,quantity,uom,party_screened,duty_rate_pct
+EXP-01,1,8482.10.50,Ball bearings steel 25mm bore,DE,US,FCA,18400,EUR,4000,pcs,yes,9.0
+EXP-01,2,8483.40,Gear reducer assembly,DE,US,FCA,9600,EUR,40,pcs,yes,2.8
+EXP-02,1,3926.90,Parts,CN,US,FOB,5200,USD,1300,pcs,no,
+EXP-02,2,39269099,Plastic cable clips nylon,CN,US,FOB,0,USD,5000,pcs,no,5.3
+EXP-03,1,84713,Laptop computers 14 inch,VN,GB,DDU,42000,USD,60,pcs,yes,
+EXP-03,2,8504.40,Laptop power adapters,VN,GB,DAP,1800,US,60,pcs,yes,0

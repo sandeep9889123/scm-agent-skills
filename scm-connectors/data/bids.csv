@@ -1,0 +1,5 @@
+supplier,price,quality,delivery,risk,sustainability
+Supplier A,248000,82,88,75,60
+Supplier B,231000,74,80,70,55
+Supplier C,262000,91,85,88,80
+Supplier D,219000,65,70,60,40

@@ -1,0 +1,151 @@
+rma,sku,reason,condition,days_since_purchase,unit_cost,resale_value,vendor_rtv_eligible
+RMA-0001,SKU-009,late delivery,new,55,39.37,76.62,yes
+RMA-0002,SKU-004,changed mind,new,67,263.07,531.26,yes
+RMA-0003,SKU-002,damaged in transit,damaged,50,31.07,46.85,yes
+RMA-0004,SKU-012,defective,defective,99,67.79,105.28,no
+RMA-0005,SKU-033,defective,defective,71,246.13,376.18,no
+RMA-0006,SKU-028,damaged in transit,damaged,98,254.99,457.19,no
+RMA-0007,SKU-017,not as described,new,38,295.26,568.31,yes
+RMA-0008,SKU-001,wrong size,new,102,269.43,476.75,yes
+RMA-0009,SKU-031,wrong size,new,111,93.04,173.7,no
+RMA-0010,SKU-014,not as described,new,30,125.2,231.82,no
+RMA-0011,SKU-024,changed mind,new,58,35.23,66.37,yes
+RMA-0012,SKU-037,changed mind,opened,75,113.63,215.36,no
+RMA-0013,SKU-002,defective,defective,92,58.62,122.91,no
+RMA-0014,SKU-039,not as described,new,91,123.84,223.03,no
+RMA-0015,SKU-025,damaged in transit,damaged,112,173.95,338.57,yes
+RMA-0016,SKU-039,not as described,opened,96,183.37,350.39,no
+RMA-0017,SKU-019,damaged in transit,damaged,19,267.3,474.37,yes
+RMA-0018,SKU-016,damaged in transit,damaged,19,285.82,466.24,yes
+RMA-0019,SKU-037,changed mind,opened,80,266.76,521.41,no
+RMA-0020,SKU-015,wrong size,new,38,36.96,71.94,no
+RMA-0021,SKU-004,damaged in transit,damaged,53,171.35,314.52,yes
+RMA-0022,SKU-008,not as described,new,59,50.73,98.15,no
+RMA-0023,SKU-014,changed mind,opened,40,135.39,242.78,no
+RMA-0024,SKU-021,wrong size,opened,86,183.99,342.92,no
+RMA-0025,SKU-034,late delivery,new,18,270.06,502.33,no
+RMA-0026,SKU-023,changed mind,new,53,249.26,503.78,yes
+RMA-0027,SKU-028,wrong size,opened,44,172.05,244.48,no
+RMA-0028,SKU-023,wrong size,new,70,179.2,335.75,yes
+RMA-0029,SKU-025,defective,defective,74,236.16,393.16,yes
+RMA-0030,SKU-031,changed mind,new,104,9.41,15.98,no
+RMA-0031,SKU-034,late delivery,new,41,231.11,416.01,no
+RMA-0032,SKU-018,changed mind,new,52,253.78,451.48,yes
+RMA-0033,SKU-003,defective,defective,110,85.21,121.05,no
+RMA-0034,SKU-033,damaged in transit,damaged,56,5.29,9.63,no
+RMA-0035,SKU-008,damaged in transit,damaged,107,299.54,624.77,yes
+RMA-0036,SKU-013,wrong size,new,105,28.96,52.95,no
+RMA-0037,SKU-025,changed mind,new,68,283.88,408.56,no
+RMA-0038,SKU-005,changed mind,new,110,190.81,365.67,yes
+RMA-0039,SKU-034,damaged in transit,damaged,26,259.56,521.79,no
+RMA-0040,SKU-004,late delivery,new,94,189.96,314.93,no
+RMA-0041,SKU-029,defective,defective,57,269.24,489.8,yes
+RMA-0042,SKU-009,changed mind,opened,93,283.16,476.35,no
+RMA-0043,SKU-023,late delivery,new,3,180.91,323.62,yes
+RMA-0044,SKU-031,damaged in transit,damaged,119,189.49,316.28,yes
+RMA-0045,SKU-039,wrong size,opened,9,211.29,409.56,yes
+RMA-0046,SKU-017,damaged in transit,damaged,9,204.02,424.2,yes
+RMA-0047,SKU-009,damaged in transit,damaged,120,31.31,50.72,no
+RMA-0048,SKU-026,wrong size,new,14,106.7,184.27,no
+RMA-0049,SKU-011,damaged in transit,damaged,87,65.45,96.29,no
+RMA-0050,SKU-028,changed mind,new,31,38.22,75.58,no
+RMA-0051,SKU-035,defective,defective,74,142.98,297.9,yes
+RMA-0052,SKU-035,wrong size,new,38,137.01,221.27,no
+RMA-0053,SKU-021,late delivery,new,7,260.04,389.69,yes
+RMA-0054,SKU-007,not as described,new,56,292.06,465.19,no
+RMA-0055,SKU-017,wrong size,new,107,65.44,96.27,yes
+RMA-0056,SKU-032,changed mind,new,86,271.99,478.53,no
+RMA-0057,SKU-006,changed mind,new,113,251.02,437.8,no
+RMA-0058,SKU-013,not as described,new,34,35.19,62.06,no
+RMA-0059,SKU-032,wrong size,opened,101,166.11,317.58,no
+RMA-0060,SKU-015,wrong size,new,112,260.64,514.97,yes
+RMA-0061,SKU-021,changed mind,opened,53,57.28,81.36,yes
+RMA-0062,SKU-038,damaged in transit,damaged,70,11.76,22.38,yes
+RMA-0063,SKU-004,late delivery,new,52,138.8,277.97,yes
+RMA-0064,SKU-010,damaged in transit,damaged,111,235.07,459.49,yes
+RMA-0065,SKU-006,changed mind,new,85,164.48,327.06,yes
+RMA-0066,SKU-011,late delivery,new,12,101.73,213.07,no
+RMA-0067,SKU-022,late delivery,new,70,9.38,19.62,no
+RMA-0068,SKU-010,late delivery,new,94,124.46,180.59,no
+RMA-0069,SKU-009,wrong size,new,42,294.6,529.55,no
+RMA-0070,SKU-035,not as described,new,99,169.47,318.15,yes
+RMA-0071,SKU-035,not as described,opened,112,164.85,232.66,yes
+RMA-0072,SKU-039,changed mind,new,89,240.52,459.57,no
+RMA-0073,SKU-039,not as described,new,92,292.63,551.31,no
+RMA-0074,SKU-039,defective,defective,44,43.35,86.37,no
+RMA-0075,SKU-006,not as described,opened,37,24.48,40.21,no
+RMA-0076,SKU-003,not as described,new,89,288.92,536.92,yes
+RMA-0077,SKU-026,wrong size,new,58,269.08,450.26,yes
+RMA-0078,SKU-040,late delivery,new,58,12.73,20.27,no
+RMA-0079,SKU-030,not as described,new,64,217.23,396.94,yes
+RMA-0080,SKU-037,not as described,new,118,257.82,439.72,yes
+RMA-0081,SKU-037,wrong size,new,26,99.43,173.58,no
+RMA-0082,SKU-034,late delivery,opened,1,98.88,166.02,yes
+RMA-0083,SKU-018,late delivery,new,114,113.76,161.64,no
+RMA-0084,SKU-040,defective,defective,43,117.38,220.67,no
+RMA-0085,SKU-018,changed mind,opened,116,41.82,74.41,no
+RMA-0086,SKU-012,defective,defective,120,84.16,148.67,yes
+RMA-0087,SKU-040,damaged in transit,damaged,38,46.4,70.99,yes
+RMA-0088,SKU-037,wrong size,opened,109,162.15,257.57,yes
+RMA-0089,SKU-037,wrong size,new,120,166.12,244.56,yes
+RMA-0090,SKU-021,defective,defective,24,206.92,366.9,yes
+RMA-0091,SKU-022,damaged in transit,damaged,50,274.62,416.7,no
+RMA-0092,SKU-015,damaged in transit,damaged,44,70.39,124.65,no
+RMA-0093,SKU-033,defective,defective,14,70.95,127.14,yes
+RMA-0094,SKU-032,defective,defective,67,285.73,452.59,yes
+RMA-0095,SKU-021,not as described,new,97,9.61,16.74,no
+RMA-0096,SKU-020,defective,defective,81,7.24,13.29,no
+RMA-0097,SKU-008,not as described,opened,117,26.98,46.86,yes
+RMA-0098,SKU-022,changed mind,new,75,158.86,248.65,no
+RMA-0099,SKU-020,changed mind,new,12,67.0,109.05,yes
+RMA-0100,SKU-014,defective,defective,94,64.68,98.41,no
+RMA-0101,SKU-034,wrong size,new,13,145.38,227.77,yes
+RMA-0102,SKU-040,defective,defective,35,9.74,20.13,yes
+RMA-0103,SKU-006,late delivery,new,5,88.63,172.25,yes
+RMA-0104,SKU-008,damaged in transit,damaged,90,161.12,292.31,yes
+RMA-0105,SKU-009,changed mind,opened,97,221.09,383.5,yes
+RMA-0106,SKU-034,wrong size,new,72,254.19,508.26,yes
+RMA-0107,SKU-036,wrong size,new,104,280.88,572.72,no
+RMA-0108,SKU-038,damaged in transit,damaged,65,286.89,485.09,no
+RMA-0109,SKU-011,not as described,new,18,87.46,152.61,yes
+RMA-0110,SKU-018,defective,defective,70,268.49,494.7,no
+RMA-0111,SKU-021,damaged in transit,damaged,101,240.0,455.73,no
+RMA-0112,SKU-040,wrong size,opened,117,43.02,63.8,yes
+RMA-0113,SKU-002,late delivery,new,18,295.69,606.99,yes
+RMA-0114,SKU-020,changed mind,new,48,51.0,94.22,no
+RMA-0115,SKU-009,wrong size,new,83,287.75,579.57,no
+RMA-0116,SKU-005,changed mind,new,27,261.2,366.7,yes
+RMA-0117,SKU-028,changed mind,opened,72,65.21,124.99,no
+RMA-0118,SKU-034,defective,defective,68,88.89,162.83,yes
+RMA-0119,SKU-032,not as described,opened,109,149.74,282.0,no
+RMA-0120,SKU-029,damaged in transit,damaged,93,270.17,557.8,no
+RMA-0121,SKU-024,wrong size,opened,109,6.88,12.11,no
+RMA-0122,SKU-005,wrong size,new,68,89.93,139.65,no
+RMA-0123,SKU-007,late delivery,opened,95,243.28,363.36,no
+RMA-0124,SKU-001,wrong size,new,81,183.94,296.77,yes
+RMA-0125,SKU-006,damaged in transit,damaged,67,7.39,11.61,yes
+RMA-0126,SKU-030,wrong size,new,45,216.68,307.03,yes
+RMA-0127,SKU-006,damaged in transit,damaged,86,158.01,271.65,no
+RMA-0128,SKU-017,defective,defective,96,141.96,295.46,no
+RMA-0129,SKU-010,defective,defective,111,45.02,81.03,yes
+RMA-0130,SKU-030,wrong size,opened,49,31.62,64.18,no
+RMA-0131,SKU-036,late delivery,new,112,120.79,184.47,yes
+RMA-0132,SKU-005,changed mind,opened,59,143.29,269.56,yes
+RMA-0133,SKU-037,late delivery,opened,84,69.09,124.9,yes
+RMA-0134,SKU-010,changed mind,new,74,58.63,121.28,no
+RMA-0135,SKU-011,wrong size,opened,13,126.52,242.03,no
+RMA-0136,SKU-020,late delivery,opened,31,27.23,48.67,yes
+RMA-0137,SKU-016,wrong size,new,102,197.73,356.77,no
+RMA-0138,SKU-020,wrong size,new,35,169.0,286.03,yes
+RMA-0139,SKU-032,late delivery,new,29,222.45,336.59,yes
+RMA-0140,SKU-017,wrong size,new,111,173.46,273.67,no
+RMA-0141,SKU-008,damaged in transit,damaged,24,216.07,437.6,no
+RMA-0142,SKU-037,not as described,new,23,5.79,9.89,yes
+RMA-0143,SKU-039,defective,defective,60,201.68,389.61,no
+RMA-0144,SKU-021,late delivery,new,18,68.2,123.15,no
+RMA-0145,SKU-002,not as described,new,104,43.55,81.55,no
+RMA-0146,SKU-004,wrong size,new,71,122.15,187.12,yes
+RMA-0147,SKU-032,changed mind,new,78,229.49,451.54,no
+RMA-0148,SKU-037,damaged in transit,damaged,57,153.52,252.47,yes
+RMA-0149,SKU-024,late delivery,opened,86,212.96,374.82,yes
+RMA-0150,SKU-004,late delivery,opened,103,121.33,241.02,no

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+dist/
+evaluation/answers/
+evaluation/prompts/
+.agents/skills/
+.claude/skills/
+.gemini/skills/
+.cursor/skills/
+.github/skills/
+.DS_Store

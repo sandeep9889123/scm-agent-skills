@@ -1,0 +1,204 @@
+req_id,date,requester,supplier,category,amount,approver_level,contract_supplier
+R-0001,2026-09-06,p.gupta,ToolMart,MRO,8380.8,2,no
+R-0002,2026-10-14,a.khan,CloudNine,Software,7855.74,2,yes
+R-0003,2026-09-29,p.gupta,TechSource,IT hardware,48965.42,3,yes
+R-0004,2026-11-02,j.doe,CloudNine,Software,692.51,1,yes
+R-0005,2026-09-12,a.khan,TechSource,IT hardware,5553.68,2,yes
+R-0006,2026-10-10,a.khan,Smith Advisory,Consulting,2233.07,1,yes
+R-0007,2026-10-07,p.gupta,BearingWorld,MRO,2126.85,1,yes
+R-0008,2026-10-17,s.roy,CloudNine,Software,469.95,1,yes
+R-0009,2026-10-26,a.khan,CloudNine,Software,3624.84,1,yes
+R-0010,2026-10-09,p.gupta,CloudNine,Software,10318.5,2,yes
+R-0011,2026-10-10,s.roy,Smith Advisory,Consulting,4591.65,1,yes
+R-0012,2026-10-31,a.khan,QuickPrint,Marketing print,5148.27,2,no
+R-0013,2026-10-24,s.roy,TechSource,IT hardware,8586.03,2,yes
+R-0014,2026-09-10,s.roy,ToolMart,MRO,2850.12,1,no
+R-0015,2026-10-26,m.lee,OfficeHub,Office supplies,2331.29,1,yes
+R-0016,2026-09-08,r.ito,ToolMart,MRO,4182.57,1,no
+R-0017,2026-10-17,r.ito,CloudNine,Software,7633.74,1,yes
+R-0018,2026-10-29,r.ito,BearingWorld,MRO,12660.06,2,yes
+R-0019,2026-09-21,j.doe,Vega Electronics,IT hardware,1172.41,1,no
+R-0020,2026-11-15,j.doe,OfficeHub,Office supplies,143833.75,4,yes
+R-0021,2026-10-09,p.gupta,Smith Advisory,Consulting,10177.47,2,yes
+R-0022,2026-09-12,j.doe,Smith Advisory,Consulting,7832.4,2,yes
+R-0023,2026-10-21,r.ito,ToolMart,MRO,9749.3,2,no
+R-0024,2026-10-26,a.khan,PrintWorks,Marketing print,9421.61,2,yes
+R-0025,2026-11-04,j.doe,Vega Electronics,IT hardware,1908.8,1,no
+R-0026,2026-10-23,s.roy,CloudNine,Software,267.2,1,yes
+R-0027,2026-10-19,j.doe,BearingWorld,MRO,9990.57,2,yes
+R-0028,2026-09-13,j.doe,PrintWorks,Marketing print,1836.77,1,yes
+R-0029,2026-11-17,p.gupta,StaplesPlus,Office supplies,708.02,1,no
+R-0030,2026-10-18,r.ito,QuickPrint,Marketing print,3702.93,1,no
+R-0031,2026-10-16,m.lee,QuickPrint,Marketing print,6951.71,1,no
+R-0032,2026-09-18,j.doe,OfficeHub,Office supplies,2999.0,1,yes
+R-0033,2026-10-02,m.lee,Smith Advisory,Consulting,11548.2,2,yes
+R-0034,2026-10-12,j.doe,CloudNine,Software,4404.41,1,yes
+R-0035,2026-11-02,s.roy,ToolMart,MRO,18165.62,2,no
+R-0036,2026-09-13,r.ito,BearingWorld,MRO,22807.21,2,yes
+R-0037,2026-11-13,r.ito,CloudNine,Software,8655.3,2,yes
+R-0038,2026-10-30,a.khan,Smith Advisory,Consulting,1151.88,1,yes
+R-0039,2026-09-22,r.ito,CloudNine,Software,3714.81,1,yes
+R-0040,2026-10-03,r.ito,BearingWorld,MRO,2254.44,1,yes
+R-0041,2026-10-13,a.khan,CloudNine,Software,6912.94,2,yes
+R-0042,2026-10-19,r.ito,Smith Advisory,Consulting,6475.59,2,yes
+R-0043,2026-09-12,j.doe,ToolMart,MRO,9116.13,2,no
+R-0044,2026-10-11,s.roy,StaplesPlus,Office supplies,7113.34,2,no
+R-0045,2026-10-20,s.roy,Smith Advisory,Consulting,1556.0,1,yes
+R-0046,2026-09-14,s.roy,QuickPrint,Marketing print,408.37,1,no
+R-0047,2026-09-29,s.roy,StaplesPlus,Office supplies,512.29,1,no
+R-0048,2026-09-05,p.gupta,ToolMart,MRO,1461.39,1,no
+R-0049,2026-11-13,s.roy,QuickPrint,Marketing print,4087.63,1,no
+R-0050,2026-10-13,a.khan,BearingWorld,MRO,3886.98,1,yes
+R-0051,2026-09-23,s.roy,BearingWorld,MRO,472.66,1,yes
+R-0052,2026-09-21,j.doe,ToolMart,MRO,430.22,1,no
+R-0053,2026-10-21,s.roy,Smith Advisory,Consulting,1423.46,1,yes
+R-0054,2026-10-12,p.gupta,StaplesPlus,Office supplies,10056.45,2,no
+R-0055,2026-11-01,m.lee,StaplesPlus,Office supplies,3624.47,1,no
+R-0056,2026-09-02,m.lee,TechSource,IT hardware,400.98,1,yes
+R-0057,2026-09-13,m.lee,BearingWorld,MRO,1559.85,1,yes
+R-0058,2026-09-20,r.ito,CloudNine,Software,4221.87,1,yes
+R-0059,2026-10-09,r.ito,ToolMart,MRO,2217.81,1,no
+R-0060,2026-09-12,s.roy,Smith Advisory,Consulting,6658.06,2,yes
+R-0061,2026-09-16,j.doe,ToolMart,MRO,1059.64,1,no
+R-0062,2026-09-03,p.gupta,OfficeHub,Office supplies,3763.06,1,yes
+R-0063,2026-09-24,s.roy,Smith Advisory,Consulting,645.93,1,yes
+R-0064,2026-11-08,a.khan,CloudNine,Software,2503.58,1,yes
+R-0065,2026-11-07,s.roy,CloudNine,Software,1214.7,1,yes
+R-0066,2026-09-16,a.khan,OfficeHub,Office supplies,7773.64,2,yes
+R-0067,2026-09-06,a.khan,Smith Advisory,Consulting,637.6,1,yes
+R-0068,2026-09-05,j.doe,Smith Advisory,Consulting,5678.73,2,yes
+R-0069,2026-09-01,a.khan,StaplesPlus,Office supplies,2172.11,1,no
+R-0070,2026-11-08,s.roy,PrintWorks,Marketing print,27214.8,3,yes
+R-0071,2026-10-16,p.gupta,Vega Electronics,IT hardware,9334.09,2,no
+R-0072,2026-09-05,a.khan,Smith Advisory,Consulting,12666.39,1,yes
+R-0073,2026-11-10,a.khan,Vega Electronics,IT hardware,10240.17,2,no
+R-0074,2026-11-10,m.lee,Smith Advisory,Consulting,741.26,1,yes
+R-0075,2026-10-03,r.ito,QuickPrint,Marketing print,5816.79,2,no
+R-0076,2026-09-25,r.ito,CloudNine,Software,4356.94,1,yes
+R-0077,2026-10-26,s.roy,PrintWorks,Marketing print,3309.94,1,yes
+R-0078,2026-09-12,m.lee,OfficeHub,Office supplies,680.11,1,yes
+R-0079,2026-09-29,s.roy,QuickPrint,Marketing print,2400.48,1,no
+R-0080,2026-11-02,j.doe,OfficeHub,Office supplies,344.75,1,yes
+R-0081,2026-11-17,j.doe,Smith Advisory,Consulting,86320.3,3,yes
+R-0082,2026-11-08,p.gupta,OfficeHub,Office supplies,888.89,1,yes
+R-0083,2026-11-05,r.ito,Smith Advisory,Consulting,3810.07,1,yes
+R-0084,2026-10-18,r.ito,TechSource,IT hardware,734.31,1,yes
+R-0085,2026-10-30,p.gupta,Vega Electronics,IT hardware,6775.83,2,no
+R-0086,2026-09-30,m.lee,QuickPrint,Marketing print,28102.04,3,no
+R-0087,2026-09-12,r.ito,BearingWorld,MRO,18998.1,2,yes
+R-0088,2026-09-02,s.roy,OfficeHub,Office supplies,12381.08,2,yes
+R-0089,2026-11-08,r.ito,BearingWorld,MRO,3690.97,1,yes
+R-0090,2026-11-07,r.ito,StaplesPlus,Office supplies,2888.09,1,no
+R-0091,2026-09-29,a.khan,Smith Advisory,Consulting,84366.96,3,yes
+R-0092,2026-10-25,s.roy,StaplesPlus,Office supplies,16928.6,2,no
+R-0093,2026-10-02,p.gupta,CloudNine,Software,2998.38,1,yes
+R-0094,2026-11-20,p.gupta,StaplesPlus,Office supplies,2241.27,1,no
+R-0095,2026-10-30,p.gupta,CloudNine,Software,28310.11,3,yes
+R-0096,2026-10-16,j.doe,CloudNine,Software,1858.61,1,yes
+R-0097,2026-09-13,s.roy,StaplesPlus,Office supplies,10796.86,2,no
+R-0098,2026-09-16,s.roy,CloudNine,Software,692.2,1,yes
+R-0099,2026-10-18,m.lee,OfficeHub,Office supplies,8431.46,2,yes
+R-0100,2026-10-27,r.ito,QuickPrint,Marketing print,22963.3,2,no
+R-0101,2026-09-18,s.roy,CloudNine,Software,6530.91,2,yes
+R-0102,2026-11-01,r.ito,CloudNine,Software,10754.86,2,yes
+R-0103,2026-09-17,m.lee,PrintWorks,Marketing print,2804.36,1,yes
+R-0104,2026-09-02,r.ito,CloudNine,Software,8018.91,2,yes
+R-0105,2026-09-02,s.roy,TechSource,IT hardware,7030.3,2,yes
+R-0106,2026-11-19,a.khan,CloudNine,Software,2468.35,1,yes
+R-0107,2026-10-02,r.ito,BearingWorld,MRO,441.0,1,yes
+R-0108,2026-11-04,p.gupta,CloudNine,Software,3142.11,1,yes
+R-0109,2026-09-05,m.lee,TechSource,IT hardware,5763.18,2,yes
+R-0110,2026-09-07,s.roy,TechSource,IT hardware,2709.25,1,yes
+R-0111,2026-10-25,r.ito,CloudNine,Software,1483.3,1,yes
+R-0112,2026-10-24,a.khan,StaplesPlus,Office supplies,1139.85,1,no
+R-0113,2026-10-06,p.gupta,PrintWorks,Marketing print,6547.66,2,yes
+R-0114,2026-09-02,r.ito,StaplesPlus,Office supplies,2687.3,1,no
+R-0115,2026-11-15,p.gupta,Smith Advisory,Consulting,1050.36,1,yes
+R-0116,2026-09-12,j.doe,Smith Advisory,Consulting,1911.79,1,yes
+R-0117,2026-11-09,p.gupta,TechSource,IT hardware,1286.15,1,yes
+R-0118,2026-09-25,s.roy,QuickPrint,Marketing print,447.19,1,no
+R-0119,2026-10-17,s.roy,Smith Advisory,Consulting,20343.58,2,yes
+R-0120,2026-09-03,a.khan,BearingWorld,MRO,354.88,1,yes
+R-0121,2026-11-12,j.doe,Smith Advisory,Consulting,6405.33,1,yes
+R-0122,2026-11-05,j.doe,BearingWorld,MRO,9158.81,2,yes
+R-0123,2026-10-22,p.gupta,Vega Electronics,IT hardware,9303.27,2,no
+R-0124,2026-09-02,p.gupta,PrintWorks,Marketing print,1855.15,1,yes
+R-0125,2026-11-10,j.doe,CloudNine,Software,2394.48,1,yes
+R-0126,2026-09-19,m.lee,TechSource,IT hardware,1178.58,1,yes
+R-0127,2026-11-20,p.gupta,Vega Electronics,IT hardware,2047.66,1,no
+R-0128,2026-11-18,m.lee,QuickPrint,Marketing print,5796.41,2,no
+R-0129,2026-10-03,j.doe,PrintWorks,Marketing print,1334.31,1,yes
+R-0130,2026-10-03,r.ito,Smith Advisory,Consulting,17488.76,2,yes
+R-0131,2026-11-14,r.ito,BearingWorld,MRO,9292.21,2,yes
+R-0132,2026-09-19,s.roy,CloudNine,Software,2667.74,1,yes
+R-0133,2026-09-25,p.gupta,StaplesPlus,Office supplies,1799.92,1,no
+R-0134,2026-09-23,s.roy,CloudNine,Software,5487.96,2,yes
+R-0135,2026-11-17,j.doe,BearingWorld,MRO,4923.41,1,yes
+R-0136,2026-10-02,j.doe,CloudNine,Software,18499.29,1,yes
+R-0137,2026-09-02,j.doe,PrintWorks,Marketing print,38377.92,3,yes
+R-0138,2026-11-09,r.ito,Smith Advisory,Consulting,1880.05,1,yes
+R-0139,2026-10-24,a.khan,PrintWorks,Marketing print,4457.77,1,yes
+R-0140,2026-10-07,a.khan,OfficeHub,Office supplies,727.39,1,yes
+R-0141,2026-11-02,a.khan,ToolMart,MRO,15496.36,2,no
+R-0142,2026-09-11,j.doe,OfficeHub,Office supplies,1873.62,1,yes
+R-0143,2026-10-25,a.khan,Smith Advisory,Consulting,980.9,1,yes
+R-0144,2026-10-05,s.roy,ToolMart,MRO,5768.78,2,no
+R-0145,2026-09-20,r.ito,ToolMart,MRO,6444.43,1,no
+R-0146,2026-11-01,j.doe,Vega Electronics,IT hardware,1085.21,1,no
+R-0147,2026-09-17,a.khan,StaplesPlus,Office supplies,14932.23,2,no
+R-0148,2026-10-23,p.gupta,CloudNine,Software,2109.95,1,yes
+R-0149,2026-11-08,p.gupta,ToolMart,MRO,16434.14,2,no
+R-0150,2026-11-13,r.ito,CloudNine,Software,2282.89,1,yes
+R-0151,2026-09-03,m.lee,BearingWorld,MRO,6951.18,1,yes
+R-0152,2026-09-18,m.lee,Smith Advisory,Consulting,998.77,1,yes
+R-0153,2026-10-24,a.khan,CloudNine,Software,18747.64,2,yes
+R-0154,2026-10-18,j.doe,TechSource,IT hardware,3105.44,1,yes
+R-0155,2026-09-21,j.doe,BearingWorld,MRO,5777.47,2,yes
+R-0156,2026-10-24,a.khan,Vega Electronics,IT hardware,1512.96,1,no
+R-0157,2026-10-09,s.roy,Vega Electronics,IT hardware,29451.93,3,no
+R-0158,2026-09-15,a.khan,CloudNine,Software,2908.07,1,yes
+R-0159,2026-10-21,s.roy,OfficeHub,Office supplies,5216.07,2,yes
+R-0160,2026-11-04,m.lee,ToolMart,MRO,7738.43,2,no
+R-0161,2026-11-06,s.roy,BearingWorld,MRO,3339.73,1,yes
+R-0162,2026-11-11,p.gupta,TechSource,IT hardware,3238.3,1,yes
+R-0163,2026-10-19,a.khan,StaplesPlus,Office supplies,3519.71,1,no
+R-0164,2026-09-10,m.lee,StaplesPlus,Office supplies,5854.09,2,no
+R-0165,2026-09-09,a.khan,Smith Advisory,Consulting,1039.45,1,yes
+R-0166,2026-09-05,a.khan,Smith Advisory,Consulting,8641.78,2,yes
+R-0167,2026-10-11,j.doe,PrintWorks,Marketing print,7521.42,1,yes
+R-0168,2026-10-21,r.ito,PrintWorks,Marketing print,26623.98,3,yes
+R-0169,2026-11-04,j.doe,PrintWorks,Marketing print,6388.19,2,yes
+R-0170,2026-09-21,a.khan,Smith Advisory,Consulting,2802.71,1,yes
+R-0171,2026-09-30,a.khan,ToolMart,MRO,396.07,1,no
+R-0172,2026-11-06,r.ito,BearingWorld,MRO,7782.62,2,yes
+R-0173,2026-11-19,s.roy,Smith Advisory,Consulting,3553.02,1,yes
+R-0174,2026-09-12,s.roy,StaplesPlus,Office supplies,8902.06,2,no
+R-0175,2026-09-12,j.doe,StaplesPlus,Office supplies,1528.31,1,no
+R-0176,2026-10-27,r.ito,Vega Electronics,IT hardware,1562.41,1,no
+R-0177,2026-10-07,s.roy,TechSource,IT hardware,26835.43,3,yes
+R-0178,2026-10-11,m.lee,CloudNine,Software,3134.22,1,yes
+R-0179,2026-09-06,p.gupta,StaplesPlus,Office supplies,4091.21,1,no
+R-0180,2026-09-02,a.khan,BearingWorld,MRO,7762.68,2,yes
+R-0181,2026-09-29,s.roy,StaplesPlus,Office supplies,2220.1,1,no
+R-0182,2026-10-30,j.doe,CloudNine,Software,2241.52,1,yes
+R-0183,2026-11-17,s.roy,OfficeHub,Office supplies,1600.96,1,yes
+R-0184,2026-10-31,a.khan,Vega Electronics,IT hardware,938.53,1,no
+R-0185,2026-10-19,j.doe,BearingWorld,MRO,2745.89,1,yes
+R-0186,2026-09-23,j.doe,QuickPrint,Marketing print,10123.05,2,no
+R-0187,2026-10-28,s.roy,TechSource,IT hardware,2423.91,1,yes
+R-0188,2026-09-12,s.roy,Smith Advisory,Consulting,6448.4,2,yes
+R-0189,2026-10-31,p.gupta,QuickPrint,Marketing print,1392.3,1,no
+R-0190,2026-11-13,s.roy,BearingWorld,MRO,22066.06,2,yes
+R-0191,2026-10-11,j.doe,OfficeHub,Office supplies,5736.91,2,yes
+R-0192,2026-10-23,m.lee,Vega Electronics,IT hardware,23960.74,2,no
+R-0193,2026-11-14,j.doe,Smith Advisory,Consulting,30065.2,3,yes
+R-0194,2026-09-22,p.gupta,OfficeHub,Office supplies,7500.09,2,yes
+R-0195,2026-10-29,s.roy,CloudNine,Software,4156.63,1,yes
+R-0196,2026-10-13,j.doe,CloudNine,Software,2069.45,1,yes
+R-0197,2026-11-09,s.roy,Vega Electronics,IT hardware,3363.99,1,no
+R-0198,2026-10-07,r.ito,CloudNine,Software,39379.62,3,yes
+R-0199,2026-10-23,j.doe,Smith Advisory,Consulting,392.37,1,yes
+R-0200,2026-10-08,s.roy,CloudNine,Software,6998.7,2,yes
+R-S1,2026-10-20,m.lee,QuickPrint,Marketing print,4700,1,no
+R-S2,2026-10-22,m.lee,QuickPrint,Marketing print,4800,1,no
+R-S3,2026-10-24,m.lee,QuickPrint,Marketing print,4900,1,no

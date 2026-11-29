@@ -1,0 +1,30 @@
+{
+  "name": "scm-connectors",
+  "version": "1.0.0",
+  "description": "Free, read-only local MCP connector over CSV data, data contracts and set-up guides for Claude, ChatGPT, Codex, Gemini CLI, Cursor and Copilot.",
+  "author": {
+    "name": "Sandeep Kumar M",
+    "url": "https://github.com/sandeep9889123"
+  },
+  "homepage": "https://github.com/sandeep9889123/scm-agent-skills/tree/main/scm-connectors",
+  "repository": "https://github.com/sandeep9889123/scm-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "supply-chain",
+    "scm",
+    "mcp",
+    "connector",
+    "data-contracts"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "SCM Connectors",
+    "shortDescription": "Free, read-only local MCP connector over CSV data, data contracts and set-up gui",
+    "longDescription": "Free, read-only local MCP connector over CSV data, data contracts and set-up guides for Claude, ChatGPT, Codex, Gemini CLI, Cursor and Copilot.",
+    "developerName": "Sandeep Kumar M",
+    "category": "Business & Operations",
+    "defaultPrompt": [
+      "Use the scm-connector-setup skill on this data."
+    ]
+  }
+}

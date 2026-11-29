@@ -1,0 +1,175 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "scm-agent-skills",
+  "version": "1.0.0",
+  "description": "Supply chain management as portable agent skills, workflow commands, specialist agents and a free local MCP connector. Works with Claude, ChatGPT, Codex, Gemini CLI, Cursor and Copilot.",
+  "owner": {
+    "name": "Sandeep Kumar M",
+    "url": "https://github.com/sandeep9889123"
+  },
+  "metadata": {
+    "repository": "https://github.com/sandeep9889123/scm-agent-skills",
+    "license": "MIT (code), CC-BY-4.0 (content)"
+  },
+  "plugins": [
+    {
+      "name": "scm-planning",
+      "displayName": "SCM Planning",
+      "description": "Demand forecasting, forecast value added, inventory policy and S&OP consensus planning.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/sandeep9889123/scm-agent-skills.git",
+        "path": "scm-planning",
+        "ref": "main"
+      },
+      "category": "supply-chain",
+      "tags": [
+        "demand-planning",
+        "forecasting",
+        "inventory",
+        "s-and-op"
+      ],
+      "repository": "https://github.com/sandeep9889123/scm-agent-skills",
+      "homepage": "https://github.com/sandeep9889123/scm-agent-skills/tree/main/scm-planning",
+      "license": "MIT",
+      "strict": true,
+      "defaultEnabled": true
+    },
+    {
+      "name": "scm-procurement",
+      "displayName": "SCM Procurement",
+      "description": "Spend analysis, should-cost and TCO, sourcing events, supplier onboarding, scorecards, P2P compliance and three-way match.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/sandeep9889123/scm-agent-skills.git",
+        "path": "scm-procurement",
+        "ref": "main"
+      },
+      "category": "supply-chain",
+      "tags": [
+        "procurement",
+        "sourcing",
+        "spend-analysis",
+        "p2p"
+      ],
+      "repository": "https://github.com/sandeep9889123/scm-agent-skills",
+      "homepage": "https://github.com/sandeep9889123/scm-agent-skills/tree/main/scm-procurement",
+      "license": "MIT",
+      "strict": true,
+      "defaultEnabled": true
+    },
+    {
+      "name": "scm-logistics",
+      "displayName": "SCM Logistics",
+      "description": "Carrier selection, freight audit, shipment exceptions, customs pre-checks and order exception handling.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/sandeep9889123/scm-agent-skills.git",
+        "path": "scm-logistics",
+        "ref": "main"
+      },
+      "category": "supply-chain",
+      "tags": [
+        "logistics",
+        "transportation",
+        "freight-audit",
+        "control-tower"
+      ],
+      "repository": "https://github.com/sandeep9889123/scm-agent-skills",
+      "homepage": "https://github.com/sandeep9889123/scm-agent-skills/tree/main/scm-logistics",
+      "license": "MIT",
+      "strict": true,
+      "defaultEnabled": true
+    },
+    {
+      "name": "scm-warehousing",
+      "displayName": "SCM Warehousing",
+      "description": "Receiving and putaway, cycle counts, wave planning and returns disposition.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/sandeep9889123/scm-agent-skills.git",
+        "path": "scm-warehousing",
+        "ref": "main"
+      },
+      "category": "supply-chain",
+      "tags": [
+        "warehousing",
+        "wms",
+        "cycle-count",
+        "returns"
+      ],
+      "repository": "https://github.com/sandeep9889123/scm-agent-skills",
+      "homepage": "https://github.com/sandeep9889123/scm-agent-skills/tree/main/scm-warehousing",
+      "license": "MIT",
+      "strict": true,
+      "defaultEnabled": true
+    },
+    {
+      "name": "scm-risk-intelligence",
+      "displayName": "SCM Risk and Market Intelligence",
+      "description": "Supplier risk monitoring and cited commodity and supply market briefs.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/sandeep9889123/scm-agent-skills.git",
+        "path": "scm-risk-intelligence",
+        "ref": "main"
+      },
+      "category": "supply-chain",
+      "tags": [
+        "supplier-risk",
+        "market-intelligence",
+        "commodities"
+      ],
+      "repository": "https://github.com/sandeep9889123/scm-agent-skills",
+      "homepage": "https://github.com/sandeep9889123/scm-agent-skills/tree/main/scm-risk-intelligence",
+      "license": "MIT",
+      "strict": true,
+      "defaultEnabled": true
+    },
+    {
+      "name": "scm-ai-ops",
+      "displayName": "SCM AI Ops",
+      "description": "AI opportunity scans, KPI reporting, agent and multi-agent design, evaluation and ROI, and the control tower workflow.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/sandeep9889123/scm-agent-skills.git",
+        "path": "scm-ai-ops",
+        "ref": "main"
+      },
+      "category": "supply-chain",
+      "tags": [
+        "ai-strategy",
+        "agents",
+        "evaluation",
+        "kpi"
+      ],
+      "repository": "https://github.com/sandeep9889123/scm-agent-skills",
+      "homepage": "https://github.com/sandeep9889123/scm-agent-skills/tree/main/scm-ai-ops",
+      "license": "MIT",
+      "strict": true,
+      "defaultEnabled": true
+    },
+    {
+      "name": "scm-connectors",
+      "displayName": "SCM Connectors",
+      "description": "Free, read-only local MCP connector over CSV data, data contracts and set-up guides for Claude, ChatGPT, Codex, Gemini CLI, Cursor and Copilot.",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/sandeep9889123/scm-agent-skills.git",
+        "path": "scm-connectors",
+        "ref": "main"
+      },
+      "category": "supply-chain",
+      "tags": [
+        "mcp",
+        "connector",
+        "data-contracts"
+      ],
+      "repository": "https://github.com/sandeep9889123/scm-agent-skills",
+      "homepage": "https://github.com/sandeep9889123/scm-agent-skills/tree/main/scm-connectors",
+      "license": "MIT",
+      "strict": true,
+      "defaultEnabled": true
+    }
+  ]
+}

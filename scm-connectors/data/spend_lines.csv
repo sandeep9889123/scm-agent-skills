@@ -1,0 +1,801 @@
+supplier,description,amount,business_unit,po_number
+Acme Steel,Hot rolled steel coil,1698.08,Plant 1,PO-10000
+Orion Chemicals,Industrial chemical,4179.0,DC East,PO-10001
+Nordic Metals,Steel bar stock,7915.44,Plant 1,PO-10002
+Acme Steel,Hot rolled steel coil,2214.29,Plant 2,PO-10003
+Delta Resins,PP resin pellets,14048.82,DC East,PO-10004
+Acme Steel,Hot rolled steel coil,1707.32,DC East,
+Acme Steel,Hot rolled steel coil,2668.54,DC East,
+CleanPro,Janitorial cleaning,1485.86,DC East,PO-10007
+Orion Chemicals,Industrial chemical,16299.33,Plant 2,PO-10008
+BoxCo,Corrugated cartons,911.26,DC East,PO-10009
+Delta Resins,PP resin pellets,1165.4,DC East,PO-10010
+Delta Resins,PP resin pellets,1926.4,HQ,
+Acme Steel,Hot rolled steel coil,3084.32,Plant 1,PO-10012
+Acme Steel,Hot rolled steel coil,885.14,HQ,PO-10013
+TechSource,Laptop refresh,937.38,Plant 1,PO-10014
+Acme Steel,Hot rolled steel coil,23297.38,Plant 2,PO-10015
+PackRight,Stretch film,3113.62,Plant 2,PO-10016
+Delta Resins,PP resin pellets,12049.16,DC East,PO-10017
+Pioneer Tools,Pump spare,383.55,Plant 1,PO-10018
+Grand Hotel,Hotel stay,6484.39,Plant 1,PO-10019
+PackRight,Stretch film,824.93,Plant 2,PO-10020
+TechSource,Laptop refresh,3604.78,DC East,PO-10021
+Acme Steel,Hot rolled steel coil,4239.35,Plant 1,PO-10022
+Acme Steel,Hot rolled steel coil,2461.6,Plant 2,PO-10023
+Delta Resins,PP resin pellets,1315.22,DC East,PO-10024
+Delta Resins,PP resin pellets,1880.33,HQ,PO-10025
+PackRight,Stretch film,1379.23,Plant 2,PO-10026
+Harbor Logistics,Warehouse handling,10386.59,DC East,PO-10027
+Delta Resins,PP resin pellets,1832.0,DC East,PO-10028
+FastFreight,Inbound freight,2199.71,Plant 2,PO-10029
+Delta Resins,PP resin pellets,733.67,DC East,
+BearingWorld,Bearing and spare parts,5398.18,HQ,PO-10031
+QuickShip,Courier shipping,4578.35,Plant 2,PO-10032
+Nordic Metals,Steel bar stock,5904.14,Plant 1,PO-10033
+Acme Steel,Hot rolled steel coil,1624.58,Plant 2,PO-10034
+Acme Steel,Hot rolled steel coil,11386.48,DC East,PO-10035
+Orion Chemicals,Industrial chemical,1149.37,Plant 1,PO-10036
+BearingWorld,Bearing and spare parts,431.05,Plant 1,PO-10037
+RoadLink,Trucking LTL,14127.5,HQ,PO-10038
+CleanPro,Janitorial cleaning,3503.29,DC East,PO-10039
+Nordic Metals,Steel bar stock,7120.09,HQ,PO-10040
+TechSource,Laptop refresh,747.49,Plant 2,
+Acme Steel,Hot rolled steel coil,10646.83,Plant 1,PO-10042
+Acme Steel,Hot rolled steel coil,1093.73,HQ,
+Delta Resins,PP resin pellets,2598.98,Plant 1,PO-10044
+Nordic Metals,Steel bar stock,2106.86,DC East,PO-10045
+Delta Resins,PP resin pellets,2082.28,HQ,PO-10046
+ToolMart,Hand tool,2162.88,DC East,PO-10047
+Acme Steel,Hot rolled steel coil,9757.11,DC East,PO-10048
+TechSource,Laptop refresh,13986.83,Plant 1,PO-10049
+BoxCo,Corrugated cartons,3239.92,Plant 1,PO-10050
+Acme Steel,Hot rolled steel coil,3575.4,Plant 2,PO-10051
+Acme Steel,Hot rolled steel coil,9882.11,DC East,PO-10052
+Acme Steel,Hot rolled steel coil,3302.2,DC East,PO-10053
+Polychem,Polymer additive,631.21,Plant 1,PO-10054
+Delta Resins,PP resin pellets,31234.09,Plant 1,PO-10055
+Delta Resins,PP resin pellets,6796.3,Plant 1,
+Atlas Fasteners,Fasteners assortment,2768.53,Plant 2,PO-10057
+CloudNine,SaaS license,544.05,DC East,PO-10058
+Acme Steel,Hot rolled steel coil,2365.5,Plant 1,PO-10059
+TechSource,Laptop refresh,16018.25,DC East,PO-10060
+BoxCo,Corrugated cartons,6707.08,HQ,PO-10061
+Acme Steel,Hot rolled steel coil,89431.49,Plant 2,PO-10062
+Acme Steel,Hot rolled steel coil,5551.96,Plant 1,
+Delta Resins,PP resin pellets,1571.08,Plant 1,PO-10064
+Acme Steel,Hot rolled steel coil,19029.1,HQ,PO-10065
+Nordic Metals,Steel bar stock,3191.94,Plant 2,PO-10066
+Summit Packaging,Pallet and packaging,2270.21,DC East,PO-10067
+CloudNine,SaaS license,1658.97,DC East,
+Acme Steel,Hot rolled steel coil,3275.73,Plant 2,PO-10069
+Vega Electronics,Monitor,17826.62,Plant 2,PO-10070
+Delta Resins,PP resin pellets,1494.68,DC East,
+CleanPro,Janitorial cleaning,1341.53,Plant 1,PO-10072
+CleanPro,Janitorial cleaning,252.3,Plant 2,PO-10073
+Orion Chemicals,Industrial chemical,8478.27,Plant 1,PO-10074
+Acme Steel,Hot rolled steel coil,310.24,DC East,PO-10075
+RoadLink,Trucking LTL,10365.07,Plant 2,PO-10076
+BoxCo,Corrugated cartons,6901.35,HQ,PO-10077
+Delta Resins,PP resin pellets,311.02,DC East,PO-10078
+TechSource,Laptop refresh,1947.48,Plant 1,
+BoxCo,Corrugated cartons,1610.27,DC East,
+Delta Resins,PP resin pellets,1415.76,Plant 2,PO-10081
+Orion Chemicals,Industrial chemical,7523.33,DC East,PO-10082
+Event Masters,Trade show event,5038.71,HQ,PO-10083
+Acme Steel,Hot rolled steel coil,6717.78,Plant 1,PO-10084
+BoxCo,Corrugated cartons,3884.04,Plant 2,PO-10085
+Orion Chemicals,Industrial chemical,1593.81,DC East,PO-10086
+BearingWorld,Bearing and spare parts,2514.53,HQ,PO-10087
+Acme Steel,Hot rolled steel coil,18268.29,Plant 2,PO-10088
+Acme Steel,Hot rolled steel coil,873.36,HQ,PO-10089
+Vega Electronics,Monitor,2691.25,HQ,PO-10090
+ValveDirect,Valve maintenance kit,19847.15,Plant 1,PO-10091
+Acme Steel,Hot rolled steel coil,1791.19,Plant 1,
+ToolMart,Hand tool,4486.88,Plant 1,PO-10093
+FastFreight,Inbound freight,8324.24,DC East,PO-10094
+Nordic Metals,Steel bar stock,1203.56,Plant 2,PO-10095
+QuickShip,Courier shipping,5784.6,DC East,PO-10096
+QuickShip,Courier shipping,1250.53,DC East,PO-10097
+ValveDirect,Valve maintenance kit,3375.27,Plant 1,PO-10098
+Orion Chemicals,Industrial chemical,1428.1,DC East,
+Event Masters,Trade show event,1217.44,DC East,PO-10100
+Orion Chemicals,Industrial chemical,1995.16,Plant 1,PO-10101
+CloudNine,SaaS license,1785.72,HQ,
+Acme Steel,Hot rolled steel coil,8875.97,HQ,PO-10103
+Delta Resins,PP resin pellets,1925.64,Plant 1,
+Acme Steel,Hot rolled steel coil,2399.92,Plant 1,PO-10105
+Acme Steel,Hot rolled steel coil,3842.36,DC East,PO-10106
+Acme Steel,Hot rolled steel coil,1427.21,Plant 2,PO-10107
+BoxCo,Corrugated cartons,1089.12,HQ,
+Nordic Metals,Steel bar stock,1336.35,HQ,
+Orion Chemicals,Industrial chemical,1025.64,DC East,
+PackRight,Stretch film,1566.59,DC East,
+Delta Resins,PP resin pellets,9486.81,HQ,PO-10112
+Polychem,Polymer additive,17146.93,HQ,PO-10113
+Delta Resins,PP resin pellets,10387.44,DC East,PO-10114
+Event Masters,Trade show event,6563.93,DC East,PO-10115
+Delta Resins,PP resin pellets,8257.91,Plant 2,PO-10116
+ValveDirect,Valve maintenance kit,22285.94,Plant 2,PO-10117
+Polychem,Polymer additive,827.19,DC East,PO-10118
+BearingWorld,Bearing and spare parts,1122.53,Plant 2,
+Pioneer Tools,Pump spare,5372.68,DC East,PO-10120
+BoxCo,Corrugated cartons,6958.49,DC East,PO-10121
+BoxCo,Corrugated cartons,7020.43,Plant 1,PO-10122
+Acme Steel,Hot rolled steel coil,722.75,Plant 1,
+BoxCo,Corrugated cartons,6468.83,HQ,PO-10124
+Event Masters,Trade show event,2610.68,Plant 2,PO-10125
+Polychem,Polymer additive,1209.06,Plant 2,PO-10126
+Delta Resins,PP resin pellets,1115.8,Plant 2,PO-10127
+BoxCo,Corrugated cartons,2170.6,DC East,PO-10128
+Delta Resins,PP resin pellets,409.23,HQ,
+LabelHub,Product labels,4447.16,Plant 2,PO-10130
+BoxCo,Corrugated cartons,3451.01,DC East,PO-10131
+Nordic Metals,Steel bar stock,2392.97,DC East,PO-10132
+Delta Resins,PP resin pellets,2522.97,Plant 2,
+Acme Steel,Hot rolled steel coil,35934.56,Plant 1,
+Vega Electronics,Monitor,3326.79,Plant 1,PO-10135
+Nordic Metals,Steel bar stock,12695.02,DC East,PO-10136
+PackRight,Stretch film,3834.48,Plant 2,PO-10137
+Vega Electronics,Monitor,5183.78,Plant 1,PO-10138
+BearingWorld,Bearing and spare parts,1876.21,HQ,
+ToolMart,Hand tool,3087.49,DC East,PO-10140
+Delta Resins,PP resin pellets,2823.2,Plant 2,PO-10141
+BoxCo,Corrugated cartons,2913.95,DC East,PO-10142
+Summit Packaging,Pallet and packaging,2875.31,DC East,PO-10143
+Delta Resins,PP resin pellets,2824.63,Plant 2,PO-10144
+Acme Steel,Hot rolled steel coil,1735.32,Plant 2,PO-10145
+CloudNine,SaaS license,5139.32,Plant 1,PO-10146
+BoxCo,Corrugated cartons,1142.9,Plant 1,PO-10147
+TechSource,Laptop refresh,2587.41,Plant 2,PO-10148
+Delta Resins,PP resin pellets,626.94,Plant 1,PO-10149
+CloudNine,SaaS license,216.51,HQ,PO-10150
+CleanPro,Janitorial cleaning,4289.26,Plant 2,PO-10151
+Vega Electronics,Monitor,11392.1,Plant 2,PO-10152
+Delta Resins,PP resin pellets,5124.75,Plant 1,PO-10153
+Acme Steel,Hot rolled steel coil,6648.07,HQ,
+CleanPro,Janitorial cleaning,580.12,DC East,PO-10155
+Orion Chemicals,Industrial chemical,3640.21,DC East,PO-10156
+Acme Steel,Hot rolled steel coil,33038.33,HQ,PO-10157
+ToolMart,Hand tool,11001.04,Plant 1,PO-10158
+CleanPro,Janitorial cleaning,35730.52,DC East,PO-10159
+Acme Steel,Hot rolled steel coil,2518.81,HQ,PO-10160
+Delta Resins,PP resin pellets,4183.8,HQ,PO-10161
+FastFreight,Inbound freight,12812.02,Plant 2,
+Polychem,Polymer additive,490.83,HQ,
+Acme Steel,Hot rolled steel coil,9180.23,HQ,PO-10164
+Acme Steel,Hot rolled steel coil,7217.22,HQ,
+TechSource,Laptop refresh,6931.63,Plant 1,PO-10166
+Acme Steel,Hot rolled steel coil,2834.26,DC East,PO-10167
+Acme Steel,Hot rolled steel coil,22430.64,DC East,PO-10168
+ToolMart,Hand tool,2822.63,Plant 1,PO-10169
+Acme Steel,Hot rolled steel coil,2086.72,Plant 2,PO-10170
+LabelHub,Product labels,4267.65,Plant 2,PO-10171
+Polychem,Polymer additive,9215.07,DC East,PO-10172
+Summit Packaging,Pallet and packaging,2594.37,Plant 2,PO-10173
+TechSource,Laptop refresh,3922.24,HQ,PO-10174
+CloudNine,SaaS license,781.12,HQ,
+CloudNine,SaaS license,31668.69,HQ,PO-10176
+Acme Steel,Hot rolled steel coil,3822.63,Plant 1,PO-10177
+CloudNine,SaaS license,6178.43,Plant 2,PO-10178
+Orion Chemicals,Industrial chemical,4340.58,HQ,PO-10179
+QuickShip,Courier shipping,3653.14,DC East,PO-10180
+Harbor Logistics,Warehouse handling,986.23,Plant 1,
+Harbor Logistics,Warehouse handling,2275.98,DC East,PO-10182
+Delta Resins,PP resin pellets,1784.66,Plant 2,PO-10183
+Nordic Metals,Steel bar stock,1430.76,Plant 2,
+BoxCo,Corrugated cartons,1696.23,Plant 1,PO-10185
+Delta Resins,PP resin pellets,236.74,Plant 2,
+Acme Steel,Hot rolled steel coil,2377.54,HQ,PO-10187
+BearingWorld,Bearing and spare parts,4280.42,Plant 2,
+ToolMart,Hand tool,3641.12,Plant 2,PO-10189
+Delta Resins,PP resin pellets,4906.96,HQ,PO-10190
+Vega Electronics,Monitor,1882.49,Plant 1,PO-10191
+Orion Chemicals,Industrial chemical,3045.87,Plant 2,PO-10192
+Delta Resins,PP resin pellets,1780.9,Plant 1,PO-10193
+Nordic Metals,Steel bar stock,3033.34,Plant 2,PO-10194
+Acme Steel,Hot rolled steel coil,119.38,Plant 1,
+BoxCo,Corrugated cartons,2381.88,HQ,PO-10196
+Nordic Metals,Steel bar stock,837.11,Plant 1,PO-10197
+Acme Steel,Hot rolled steel coil,2719.54,HQ,PO-10198
+Acme Steel,Hot rolled steel coil,2619.3,HQ,PO-10199
+TechSource,Laptop refresh,1381.68,Plant 2,PO-10200
+TechSource,Laptop refresh,4585.41,DC East,PO-10201
+Acme Steel,Hot rolled steel coil,3697.26,Plant 1,PO-10202
+Harbor Logistics,Warehouse handling,33335.05,Plant 2,PO-10203
+Delta Resins,PP resin pellets,1167.84,Plant 2,
+FastFreight,Inbound freight,3376.66,Plant 1,PO-10205
+BoxCo,Corrugated cartons,3066.32,Plant 1,PO-10206
+Polychem,Polymer additive,1543.11,HQ,PO-10207
+Delta Resins,PP resin pellets,1872.31,Plant 1,
+Acme Steel,Hot rolled steel coil,910.35,HQ,PO-10209
+Event Masters,Trade show event,1342.61,Plant 1,
+Acme Steel,Hot rolled steel coil,6865.42,Plant 1,PO-10211
+Acme Steel,Hot rolled steel coil,6568.68,HQ,PO-10212
+Delta Resins,PP resin pellets,885.42,Plant 2,PO-10213
+Acme Steel,Hot rolled steel coil,2144.47,Plant 2,PO-10214
+Acme Steel,Hot rolled steel coil,5894.27,DC East,PO-10215
+Delta Resins,PP resin pellets,5955.15,HQ,PO-10216
+RoadLink,Trucking LTL,595.17,Plant 1,PO-10217
+FastFreight,Inbound freight,7553.72,DC East,
+Acme Steel,Hot rolled steel coil,12234.05,DC East,PO-10219
+Acme Steel,Hot rolled steel coil,4527.68,Plant 2,PO-10220
+Nordic Metals,Steel bar stock,2644.75,Plant 2,PO-10221
+LabelHub,Product labels,2928.24,Plant 1,PO-10222
+Nordic Metals,Steel bar stock,1267.59,Plant 2,PO-10223
+Summit Packaging,Pallet and packaging,1662.86,HQ,PO-10224
+Delta Resins,PP resin pellets,1227.72,HQ,
+Acme Steel,Hot rolled steel coil,4463.02,Plant 1,PO-10226
+CloudNine,SaaS license,21841.59,DC East,PO-10227
+Delta Resins,PP resin pellets,665.14,HQ,PO-10228
+RoadLink,Trucking LTL,20647.76,Plant 2,PO-10229
+Smith Advisory,Consulting engagement,3282.69,Plant 1,
+Nordic Metals,Steel bar stock,972.11,Plant 2,
+Vega Electronics,Monitor,2068.68,HQ,PO-10232
+Acme Steel,Hot rolled steel coil,313.81,Plant 1,
+CleanPro,Janitorial cleaning,2394.28,Plant 2,PO-10234
+Event Masters,Trade show event,6493.93,DC East,PO-10235
+LabelHub,Product labels,5986.26,Plant 2,PO-10236
+Delta Resins,PP resin pellets,5574.22,Plant 1,PO-10237
+Harbor Logistics,Warehouse handling,11988.88,Plant 1,PO-10238
+Acme Steel,Hot rolled steel coil,495.61,Plant 1,PO-10239
+QuickShip,Courier shipping,30208.84,HQ,PO-10240
+Acme Steel,Hot rolled steel coil,5225.18,Plant 1,PO-10241
+Acme Steel,Hot rolled steel coil,2438.44,DC East,PO-10242
+Orion Chemicals,Industrial chemical,1800.53,DC East,
+CloudNine,SaaS license,5482.29,DC East,PO-10244
+Acme Steel,Hot rolled steel coil,7520.49,Plant 1,PO-10245
+Acme Steel,Hot rolled steel coil,1100.16,Plant 1,PO-10246
+Delta Resins,PP resin pellets,5875.95,DC East,PO-10247
+Acme Steel,Hot rolled steel coil,1156.16,HQ,
+BearingWorld,Bearing and spare parts,1952.99,DC East,PO-10249
+Acme Steel,Hot rolled steel coil,1884.05,DC East,
+Acme Steel,Hot rolled steel coil,1943.16,HQ,PO-10251
+CloudNine,SaaS license,1769.44,DC East,
+Acme Steel,Hot rolled steel coil,9448.36,HQ,PO-10253
+Polychem,Polymer additive,192.39,Plant 2,PO-10254
+TechSource,Laptop refresh,4211.82,DC East,PO-10255
+Event Masters,Trade show event,4355.98,DC East,PO-10256
+Event Masters,Trade show event,3567.14,DC East,PO-10257
+FastFreight,Inbound freight,6715.93,Plant 2,PO-10258
+Acme Steel,Hot rolled steel coil,5360.31,Plant 2,PO-10259
+Vega Electronics,Monitor,877.12,DC East,PO-10260
+Acme Steel,Hot rolled steel coil,6089.61,HQ,PO-10261
+FastFreight,Inbound freight,2099.81,HQ,PO-10262
+BoxCo,Corrugated cartons,7457.7,Plant 1,PO-10263
+Delta Resins,PP resin pellets,595.21,Plant 1,PO-10264
+RoadLink,Trucking LTL,3400.16,HQ,PO-10265
+CleanPro,Janitorial cleaning,821.12,DC East,PO-10266
+Acme Steel,Hot rolled steel coil,1817.07,DC East,PO-10267
+Acme Steel,Hot rolled steel coil,8952.63,DC East,PO-10268
+RoadLink,Trucking LTL,7040.04,DC East,PO-10269
+CleanPro,Janitorial cleaning,1430.98,HQ,PO-10270
+Nordic Metals,Steel bar stock,1913.89,Plant 2,
+RoadLink,Trucking LTL,2122.2,HQ,PO-10272
+Vega Electronics,Monitor,3084.86,DC East,PO-10273
+Acme Steel,Hot rolled steel coil,1249.24,Plant 2,PO-10274
+Nordic Metals,Steel bar stock,10235.45,Plant 1,PO-10275
+ValveDirect,Valve maintenance kit,1149.86,DC East,PO-10276
+PackRight,Stretch film,2124.02,Plant 1,PO-10277
+Delta Resins,PP resin pellets,2308.34,Plant 2,PO-10278
+CleanPro,Janitorial cleaning,7064.96,DC East,PO-10279
+BoxCo,Corrugated cartons,5731.78,Plant 2,PO-10280
+PackRight,Stretch film,6828.93,HQ,PO-10281
+Delta Resins,PP resin pellets,2084.1,DC East,PO-10282
+Delta Resins,PP resin pellets,3305.92,Plant 1,PO-10283
+BoxCo,Corrugated cartons,21056.97,HQ,PO-10284
+Delta Resins,PP resin pellets,7504.62,HQ,PO-10285
+Acme Steel,Hot rolled steel coil,3111.8,DC East,
+BearingWorld,Bearing and spare parts,10135.76,HQ,PO-10287
+Nordic Metals,Steel bar stock,2318.76,Plant 2,
+Delta Resins,PP resin pellets,10760.2,DC East,PO-10289
+FastFreight,Inbound freight,5757.68,Plant 2,PO-10290
+Delta Resins,PP resin pellets,2409.5,Plant 2,PO-10291
+Harbor Logistics,Warehouse handling,26426.1,Plant 2,PO-10292
+TechSource,Laptop refresh,534.9,HQ,
+PackRight,Stretch film,2758.61,Plant 1,
+Orion Chemicals,Industrial chemical,1548.61,HQ,PO-10295
+Delta Resins,PP resin pellets,6795.9,HQ,PO-10296
+Delta Resins,PP resin pellets,12119.42,HQ,PO-10297
+CleanPro,Janitorial cleaning,2051.27,Plant 2,PO-10298
+TechSource,Laptop refresh,2743.0,DC East,PO-10299
+Summit Packaging,Pallet and packaging,2371.26,HQ,PO-10300
+Harbor Logistics,Warehouse handling,3164.12,Plant 2,
+Nordic Metals,Steel bar stock,8384.6,HQ,PO-10302
+Acme Steel,Hot rolled steel coil,7120.91,HQ,PO-10303
+Polychem,Polymer additive,4477.9,DC East,PO-10304
+Delta Resins,PP resin pellets,11190.15,Plant 2,PO-10305
+Acme Steel,Hot rolled steel coil,482.39,Plant 1,
+Delta Resins,PP resin pellets,9486.09,Plant 1,PO-10307
+BearingWorld,Bearing and spare parts,4006.33,DC East,PO-10308
+Polychem,Polymer additive,1152.23,Plant 2,PO-10309
+ToolMart,Hand tool,4238.05,HQ,PO-10310
+Summit Packaging,Pallet and packaging,5720.21,Plant 1,PO-10311
+Delta Resins,PP resin pellets,8689.69,HQ,PO-10312
+Smith Advisory,Consulting engagement,11974.18,Plant 2,PO-10313
+Acme Steel,Hot rolled steel coil,2955.19,HQ,PO-10314
+Nordic Metals,Steel bar stock,530.43,Plant 1,PO-10315
+CloudNine,SaaS license,25531.84,HQ,PO-10316
+Nordic Metals,Steel bar stock,1318.06,Plant 1,PO-10317
+Acme Steel,Hot rolled steel coil,21442.86,HQ,PO-10318
+FastFreight,Inbound freight,9640.29,HQ,PO-10319
+Vega Electronics,Monitor,1098.05,HQ,PO-10320
+Smith Advisory,Consulting engagement,5924.42,Plant 2,PO-10321
+Acme Steel,Hot rolled steel coil,4417.16,Plant 2,PO-10322
+Acme Steel,Hot rolled steel coil,13360.51,DC East,PO-10323
+Acme Steel,Hot rolled steel coil,2092.7,Plant 2,
+Orion Chemicals,Industrial chemical,2442.08,Plant 1,PO-10325
+Nordic Metals,Steel bar stock,909.99,Plant 2,PO-10326
+Grand Hotel,Hotel stay,4838.57,Plant 1,PO-10327
+Polychem,Polymer additive,6806.16,DC East,PO-10328
+Acme Steel,Hot rolled steel coil,3698.15,DC East,PO-10329
+CleanPro,Janitorial cleaning,2919.7,Plant 1,PO-10330
+Orion Chemicals,Industrial chemical,3475.02,Plant 1,PO-10331
+Polychem,Polymer additive,8350.55,DC East,PO-10332
+Delta Resins,PP resin pellets,648.44,Plant 1,
+Smith Advisory,Consulting engagement,31630.78,DC East,PO-10334
+Harbor Logistics,Warehouse handling,2269.5,DC East,PO-10335
+Delta Resins,PP resin pellets,10524.24,HQ,PO-10336
+Pioneer Tools,Pump spare,1343.15,HQ,PO-10337
+BoxCo,Corrugated cartons,2284.06,DC East,PO-10338
+Acme Steel,Hot rolled steel coil,12961.01,Plant 2,PO-10339
+Acme Steel,Hot rolled steel coil,11353.21,Plant 2,PO-10340
+Pioneer Tools,Pump spare,842.09,Plant 1,PO-10341
+CloudNine,SaaS license,2267.72,Plant 2,PO-10342
+Event Masters,Trade show event,3558.48,Plant 2,PO-10343
+ToolMart,Hand tool,335.48,HQ,PO-10344
+Orion Chemicals,Industrial chemical,15103.45,DC East,PO-10345
+PackRight,Stretch film,13296.31,HQ,PO-10346
+Pioneer Tools,Pump spare,663.91,HQ,
+RoadLink,Trucking LTL,272.18,Plant 2,PO-10348
+Orion Chemicals,Industrial chemical,5121.15,HQ,PO-10349
+BoxCo,Corrugated cartons,45516.67,HQ,PO-10350
+CleanPro,Janitorial cleaning,2569.95,DC East,PO-10351
+Acme Steel,Hot rolled steel coil,4453.99,Plant 2,PO-10352
+Grand Hotel,Hotel stay,4471.33,HQ,
+Acme Steel,Hot rolled steel coil,3364.89,Plant 2,PO-10354
+TechSource,Laptop refresh,3469.12,HQ,PO-10355
+ToolMart,Hand tool,748.17,HQ,PO-10356
+Event Masters,Trade show event,10110.24,HQ,PO-10357
+TechSource,Laptop refresh,3721.17,Plant 2,PO-10358
+Delta Resins,PP resin pellets,437.82,Plant 2,
+TechSource,Laptop refresh,1691.66,HQ,
+Acme Steel,Hot rolled steel coil,1078.71,HQ,
+PackRight,Stretch film,11830.88,HQ,PO-10362
+Orion Chemicals,Industrial chemical,3691.0,HQ,PO-10363
+BoxCo,Corrugated cartons,18013.59,Plant 2,PO-10364
+Delta Resins,PP resin pellets,3219.45,Plant 2,PO-10365
+BearingWorld,Bearing and spare parts,1898.32,DC East,PO-10366
+Atlas Fasteners,Fasteners assortment,1018.84,Plant 2,PO-10367
+Harbor Logistics,Warehouse handling,4950.78,Plant 1,PO-10368
+Delta Resins,PP resin pellets,3313.88,HQ,PO-10369
+BoxCo,Corrugated cartons,3078.27,Plant 2,PO-10370
+Delta Resins,PP resin pellets,3526.16,Plant 2,PO-10371
+CleanPro,Janitorial cleaning,2541.19,DC East,PO-10372
+LabelHub,Product labels,890.47,Plant 1,
+Acme Steel,Hot rolled steel coil,1323.09,Plant 2,
+FastFreight,Inbound freight,2169.89,HQ,PO-10375
+Acme Steel,Hot rolled steel coil,6021.17,Plant 1,PO-10376
+TechSource,Laptop refresh,5115.78,Plant 1,
+Delta Resins,PP resin pellets,7270.31,DC East,PO-10378
+Delta Resins,PP resin pellets,1298.12,HQ,PO-10379
+Harbor Logistics,Warehouse handling,371.93,HQ,PO-10380
+Harbor Logistics,Warehouse handling,3738.63,Plant 1,PO-10381
+Delta Resins,PP resin pellets,1804.99,Plant 2,PO-10382
+Acme Steel,Hot rolled steel coil,1473.48,Plant 1,PO-10383
+CleanPro,Janitorial cleaning,2534.33,Plant 1,PO-10384
+Nordic Metals,Steel bar stock,763.99,HQ,PO-10385
+Acme Steel,Hot rolled steel coil,4129.89,Plant 2,PO-10386
+Delta Resins,PP resin pellets,2338.45,Plant 2,PO-10387
+BoxCo,Corrugated cartons,2050.77,Plant 1,PO-10388
+Delta Resins,PP resin pellets,19400.3,HQ,PO-10389
+CleanPro,Janitorial cleaning,11243.66,HQ,PO-10390
+Orion Chemicals,Industrial chemical,371.46,HQ,
+CleanPro,Janitorial cleaning,683.74,Plant 1,
+TechSource,Laptop refresh,11223.36,Plant 2,PO-10393
+FastFreight,Inbound freight,3689.57,DC East,PO-10394
+BearingWorld,Bearing and spare parts,1000.79,HQ,PO-10395
+Acme Steel,Hot rolled steel coil,2987.91,Plant 1,PO-10396
+BearingWorld,Bearing and spare parts,3858.29,DC East,PO-10397
+Acme Steel,Hot rolled steel coil,3977.48,Plant 2,PO-10398
+TechSource,Laptop refresh,2839.69,DC East,PO-10399
+Nordic Metals,Steel bar stock,1668.14,HQ,PO-10400
+Delta Resins,PP resin pellets,4217.25,Plant 2,PO-10401
+Delta Resins,PP resin pellets,1709.6,Plant 1,PO-10402
+BoxCo,Corrugated cartons,240.81,HQ,PO-10403
+Vega Electronics,Monitor,727.49,Plant 1,PO-10404
+Orion Chemicals,Industrial chemical,1317.49,HQ,
+Acme Steel,Hot rolled steel coil,1180.39,Plant 1,PO-10406
+BearingWorld,Bearing and spare parts,2343.56,DC East,PO-10407
+Orion Chemicals,Industrial chemical,4845.04,Plant 2,PO-10408
+Acme Steel,Hot rolled steel coil,3516.82,Plant 1,PO-10409
+FastFreight,Inbound freight,1340.29,DC East,PO-10410
+PackRight,Stretch film,3368.78,HQ,PO-10411
+Harbor Logistics,Warehouse handling,765.71,DC East,PO-10412
+Acme Steel,Hot rolled steel coil,14211.85,Plant 2,PO-10413
+Summit Packaging,Pallet and packaging,3054.89,DC East,PO-10414
+PackRight,Stretch film,805.51,Plant 1,
+Acme Steel,Hot rolled steel coil,11720.49,Plant 2,PO-10416
+PackRight,Stretch film,13915.84,Plant 1,PO-10417
+Acme Steel,Hot rolled steel coil,64136.87,Plant 1,PO-10418
+FastFreight,Inbound freight,13078.98,HQ,PO-10419
+CleanPro,Janitorial cleaning,5728.07,DC East,PO-10420
+CloudNine,SaaS license,1727.86,Plant 1,PO-10421
+Delta Resins,PP resin pellets,412.2,Plant 1,PO-10422
+Delta Resins,PP resin pellets,9919.99,Plant 1,PO-10423
+BoxCo,Corrugated cartons,7585.91,HQ,PO-10424
+Acme Steel,Hot rolled steel coil,2129.27,DC East,PO-10425
+BoxCo,Corrugated cartons,2337.85,DC East,PO-10426
+Acme Steel,Hot rolled steel coil,3699.72,HQ,PO-10427
+CloudNine,SaaS license,2385.04,Plant 1,PO-10428
+TechSource,Laptop refresh,2132.04,Plant 2,PO-10429
+Orion Chemicals,Industrial chemical,44840.29,Plant 1,PO-10430
+Acme Steel,Hot rolled steel coil,12373.53,Plant 2,
+Delta Resins,PP resin pellets,6290.5,DC East,PO-10432
+PackRight,Stretch film,3420.18,Plant 2,PO-10433
+LabelHub,Product labels,2580.49,HQ,PO-10434
+Acme Steel,Hot rolled steel coil,8908.88,Plant 2,PO-10435
+BearingWorld,Bearing and spare parts,1384.04,Plant 1,PO-10436
+Atlas Fasteners,Fasteners assortment,6740.39,Plant 2,PO-10437
+BoxCo,Corrugated cartons,4817.62,HQ,PO-10438
+TechSource,Laptop refresh,3895.08,HQ,PO-10439
+Nordic Metals,Steel bar stock,14803.84,Plant 1,PO-10440
+Nordic Metals,Steel bar stock,2450.08,HQ,
+Delta Resins,PP resin pellets,675.24,HQ,
+ToolMart,Hand tool,24357.44,DC East,PO-10443
+ValveDirect,Valve maintenance kit,2847.39,Plant 2,PO-10444
+ValveDirect,Valve maintenance kit,1415.45,Plant 1,PO-10445
+ToolMart,Hand tool,1593.05,HQ,PO-10446
+Acme Steel,Hot rolled steel coil,14118.42,HQ,PO-10447
+Acme Steel,Hot rolled steel coil,322.45,Plant 2,
+CleanPro,Janitorial cleaning,1489.11,HQ,
+Acme Steel,Hot rolled steel coil,7988.24,Plant 1,PO-10450
+CleanPro,Janitorial cleaning,2090.06,HQ,PO-10451
+Orion Chemicals,Industrial chemical,1749.28,Plant 1,PO-10452
+BoxCo,Corrugated cartons,269.78,HQ,
+Delta Resins,PP resin pellets,4564.77,DC East,PO-10454
+Delta Resins,PP resin pellets,2314.57,HQ,PO-10455
+Acme Steel,Hot rolled steel coil,1615.58,HQ,PO-10456
+Delta Resins,PP resin pellets,2972.21,HQ,PO-10457
+Delta Resins,PP resin pellets,2118.52,Plant 2,PO-10458
+Vega Electronics,Monitor,25008.06,DC East,PO-10459
+Acme Steel,Hot rolled steel coil,25991.61,Plant 1,PO-10460
+Acme Steel,Hot rolled steel coil,2512.42,HQ,PO-10461
+CloudNine,SaaS license,1259.15,DC East,PO-10462
+Acme Steel,Hot rolled steel coil,1326.39,Plant 1,
+Polychem,Polymer additive,1829.39,HQ,PO-10464
+Delta Resins,PP resin pellets,2306.29,Plant 2,PO-10465
+BoxCo,Corrugated cartons,5501.19,HQ,PO-10466
+Delta Resins,PP resin pellets,5640.38,Plant 1,PO-10467
+Delta Resins,PP resin pellets,998.41,Plant 2,
+LabelHub,Product labels,12073.4,DC East,PO-10469
+CleanPro,Janitorial cleaning,1407.01,HQ,
+PackRight,Stretch film,514.59,HQ,PO-10471
+TechSource,Laptop refresh,3203.08,Plant 1,PO-10472
+Acme Steel,Hot rolled steel coil,1526.64,Plant 1,PO-10473
+Acme Steel,Hot rolled steel coil,2404.73,DC East,PO-10474
+BoxCo,Corrugated cartons,677.04,Plant 1,PO-10475
+Acme Steel,Hot rolled steel coil,3802.4,DC East,PO-10476
+Delta Resins,PP resin pellets,1531.62,Plant 2,PO-10477
+BoxCo,Corrugated cartons,122.92,DC East,PO-10478
+Event Masters,Trade show event,3311.84,Plant 2,PO-10479
+PackRight,Stretch film,2150.38,DC East,PO-10480
+BoxCo,Corrugated cartons,4365.15,Plant 2,PO-10481
+Vega Electronics,Monitor,2507.42,HQ,PO-10482
+Acme Steel,Hot rolled steel coil,3576.13,HQ,PO-10483
+Orion Chemicals,Industrial chemical,14956.66,DC East,
+Vega Electronics,Monitor,7337.19,Plant 2,PO-10485
+Delta Resins,PP resin pellets,3600.4,DC East,PO-10486
+Smith Advisory,Consulting engagement,1681.39,HQ,PO-10487
+Delta Resins,PP resin pellets,32784.67,Plant 1,PO-10488
+Acme Steel,Hot rolled steel coil,998.77,HQ,PO-10489
+ToolMart,Hand tool,2915.41,Plant 1,PO-10490
+Acme Steel,Hot rolled steel coil,1067.41,Plant 1,PO-10491
+Nordic Metals,Steel bar stock,811.06,HQ,
+CloudNine,SaaS license,2966.64,Plant 1,PO-10493
+Delta Resins,PP resin pellets,647.73,HQ,
+Vega Electronics,Monitor,6035.89,Plant 2,PO-10495
+Delta Resins,PP resin pellets,4866.48,Plant 2,PO-10496
+Orion Chemicals,Industrial chemical,4903.71,Plant 1,PO-10497
+TechSource,Laptop refresh,3316.21,HQ,PO-10498
+Acme Steel,Hot rolled steel coil,1635.41,HQ,PO-10499
+Acme Steel,Hot rolled steel coil,11357.91,Plant 2,PO-10500
+Acme Steel,Hot rolled steel coil,2655.61,Plant 1,PO-10501
+Nordic Metals,Steel bar stock,2979.51,Plant 1,PO-10502
+Acme Steel,Hot rolled steel coil,7431.32,Plant 2,PO-10503
+Orion Chemicals,Industrial chemical,1362.35,HQ,PO-10504
+Vega Electronics,Monitor,2583.0,HQ,PO-10505
+TechSource,Laptop refresh,7217.2,DC East,PO-10506
+Acme Steel,Hot rolled steel coil,1204.08,HQ,PO-10507
+CleanPro,Janitorial cleaning,11332.97,Plant 2,PO-10508
+Polychem,Polymer additive,11102.85,DC East,PO-10509
+TechSource,Laptop refresh,19936.66,Plant 2,PO-10510
+Delta Resins,PP resin pellets,6267.79,Plant 2,PO-10511
+PackRight,Stretch film,1173.5,Plant 1,
+Acme Steel,Hot rolled steel coil,4617.06,HQ,PO-10513
+Acme Steel,Hot rolled steel coil,460.43,Plant 2,
+BearingWorld,Bearing and spare parts,2522.67,DC East,PO-10515
+Vega Electronics,Monitor,4762.46,HQ,PO-10516
+Acme Steel,Hot rolled steel coil,976.8,Plant 2,
+BoxCo,Corrugated cartons,865.39,Plant 2,
+BoxCo,Corrugated cartons,4592.34,HQ,PO-10519
+ValveDirect,Valve maintenance kit,5808.94,Plant 2,PO-10520
+BoxCo,Corrugated cartons,3059.05,DC East,PO-10521
+QuickShip,Courier shipping,16125.08,HQ,PO-10522
+Delta Resins,PP resin pellets,12661.53,Plant 2,PO-10523
+BoxCo,Corrugated cartons,297.63,HQ,PO-10524
+Delta Resins,PP resin pellets,318.73,Plant 1,
+Grand Hotel,Hotel stay,4335.61,HQ,PO-10526
+Acme Steel,Hot rolled steel coil,646.28,HQ,PO-10527
+RoadLink,Trucking LTL,3132.36,Plant 1,PO-10528
+Acme Steel,Hot rolled steel coil,2172.98,Plant 2,PO-10529
+Nordic Metals,Steel bar stock,5689.81,Plant 2,PO-10530
+TechSource,Laptop refresh,22863.37,Plant 1,PO-10531
+PackRight,Stretch film,735.7,Plant 1,PO-10532
+CloudNine,SaaS license,9858.15,DC East,PO-10533
+Delta Resins,PP resin pellets,675.03,Plant 1,PO-10534
+Summit Packaging,Pallet and packaging,3880.56,HQ,PO-10535
+BoxCo,Corrugated cartons,789.24,Plant 1,
+BearingWorld,Bearing and spare parts,9166.69,DC East,PO-10537
+Delta Resins,PP resin pellets,2368.95,Plant 1,PO-10538
+BoxCo,Corrugated cartons,1415.22,Plant 2,PO-10539
+TechSource,Laptop refresh,2850.09,Plant 2,PO-10540
+BoxCo,Corrugated cartons,1536.51,Plant 1,PO-10541
+Acme Steel,Hot rolled steel coil,2305.55,HQ,PO-10542
+PackRight,Stretch film,819.3,DC East,PO-10543
+Summit Packaging,Pallet and packaging,676.92,HQ,
+Acme Steel,Hot rolled steel coil,4777.38,Plant 2,PO-10545
+Harbor Logistics,Warehouse handling,4498.49,Plant 1,PO-10546
+Delta Resins,PP resin pellets,5295.89,HQ,PO-10547
+BoxCo,Corrugated cartons,9042.14,Plant 1,PO-10548
+Nordic Metals,Steel bar stock,1055.17,HQ,PO-10549
+Acme Steel,Hot rolled steel coil,2234.17,HQ,PO-10550
+CleanPro,Janitorial cleaning,4301.53,Plant 1,PO-10551
+FastFreight,Inbound freight,2774.32,Plant 2,PO-10552
+Orion Chemicals,Industrial chemical,1015.88,Plant 2,
+RoadLink,Trucking LTL,1448.52,Plant 1,PO-10554
+Delta Resins,PP resin pellets,1414.22,HQ,
+Vega Electronics,Monitor,21091.01,Plant 1,PO-10556
+Harbor Logistics,Warehouse handling,8905.24,DC East,PO-10557
+BearingWorld,Bearing and spare parts,846.32,Plant 2,PO-10558
+Delta Resins,PP resin pellets,3788.99,HQ,PO-10559
+Polychem,Polymer additive,403.64,Plant 2,PO-10560
+CleanPro,Janitorial cleaning,877.98,Plant 2,PO-10561
+Polychem,Polymer additive,5869.41,Plant 1,PO-10562
+BoxCo,Corrugated cartons,170.75,HQ,PO-10563
+CleanPro,Janitorial cleaning,2263.07,HQ,PO-10564
+Acme Steel,Hot rolled steel coil,1513.08,HQ,
+PackRight,Stretch film,5040.75,Plant 1,PO-10566
+Delta Resins,PP resin pellets,5874.24,DC East,PO-10567
+Pioneer Tools,Pump spare,596.76,Plant 2,PO-10568
+Acme Steel,Hot rolled steel coil,1244.62,HQ,PO-10569
+Harbor Logistics,Warehouse handling,606.06,Plant 2,
+Acme Steel,Hot rolled steel coil,11594.47,DC East,PO-10571
+FastFreight,Inbound freight,1618.26,DC East,PO-10572
+TechSource,Laptop refresh,111.94,Plant 1,PO-10573
+BoxCo,Corrugated cartons,1758.34,Plant 2,
+BoxCo,Corrugated cartons,1416.81,Plant 1,PO-10575
+Acme Steel,Hot rolled steel coil,1111.3,HQ,PO-10576
+Polychem,Polymer additive,2042.2,Plant 2,
+Polychem,Polymer additive,4036.45,Plant 2,PO-10578
+CloudNine,SaaS license,921.93,Plant 2,PO-10579
+Polychem,Polymer additive,1159.0,Plant 2,PO-10580
+Pioneer Tools,Pump spare,2566.01,DC East,PO-10581
+TechSource,Laptop refresh,715.29,Plant 2,
+RoadLink,Trucking LTL,4285.5,Plant 2,PO-10583
+Acme Steel,Hot rolled steel coil,5939.72,DC East,PO-10584
+Delta Resins,PP resin pellets,2954.46,DC East,PO-10585
+Nordic Metals,Steel bar stock,4104.52,Plant 1,PO-10586
+PackRight,Stretch film,965.35,Plant 2,PO-10587
+Acme Steel,Hot rolled steel coil,439.48,Plant 1,
+BearingWorld,Bearing and spare parts,7399.78,Plant 1,PO-10589
+Acme Steel,Hot rolled steel coil,897.85,Plant 2,PO-10590
+Event Masters,Trade show event,6219.2,HQ,
+Delta Resins,PP resin pellets,631.76,HQ,
+Delta Resins,PP resin pellets,2426.08,Plant 1,PO-10593
+Acme Steel,Hot rolled steel coil,9589.65,DC East,PO-10594
+TechSource,Laptop refresh,7581.58,DC East,PO-10595
+PackRight,Stretch film,1437.05,HQ,PO-10596
+QuickShip,Courier shipping,4574.55,DC East,PO-10597
+Orion Chemicals,Industrial chemical,634.94,Plant 2,PO-10598
+Acme Steel,Hot rolled steel coil,2336.75,Plant 2,PO-10599
+Acme Steel,Hot rolled steel coil,1359.75,HQ,PO-10600
+Delta Resins,PP resin pellets,4469.17,HQ,PO-10601
+Delta Resins,PP resin pellets,8979.75,Plant 2,
+Acme Steel,Hot rolled steel coil,2765.5,Plant 2,
+Orion Chemicals,Industrial chemical,27550.36,HQ,PO-10604
+Polychem,Polymer additive,518.34,HQ,PO-10605
+BoxCo,Corrugated cartons,1833.83,Plant 2,PO-10606
+BoxCo,Corrugated cartons,1781.47,HQ,PO-10607
+Pioneer Tools,Pump spare,2076.65,DC East,PO-10608
+CleanPro,Janitorial cleaning,719.86,HQ,
+Acme Steel,Hot rolled steel coil,2329.51,Plant 1,PO-10610
+Polychem,Polymer additive,526.95,Plant 2,PO-10611
+Delta Resins,PP resin pellets,2327.85,HQ,PO-10612
+Acme Steel,Hot rolled steel coil,2280.63,Plant 1,PO-10613
+Delta Resins,PP resin pellets,8540.45,Plant 1,PO-10614
+BoxCo,Corrugated cartons,4611.81,HQ,PO-10615
+LabelHub,Product labels,1502.81,HQ,
+CloudNine,SaaS license,4647.0,Plant 1,PO-10617
+Acme Steel,Hot rolled steel coil,4805.13,HQ,PO-10618
+BoxCo,Corrugated cartons,11463.51,HQ,PO-10619
+PackRight,Stretch film,1725.07,DC East,
+FastFreight,Inbound freight,752.76,DC East,
+Acme Steel,Hot rolled steel coil,4653.64,DC East,PO-10622
+Summit Packaging,Pallet and packaging,428.9,Plant 1,PO-10623
+Event Masters,Trade show event,7355.8,DC East,PO-10624
+Acme Steel,Hot rolled steel coil,1089.79,DC East,PO-10625
+Nordic Metals,Steel bar stock,37515.65,HQ,PO-10626
+CloudNine,SaaS license,11158.18,DC East,
+Acme Steel,Hot rolled steel coil,2295.73,HQ,PO-10628
+PackRight,Stretch film,1167.5,DC East,PO-10629
+Delta Resins,PP resin pellets,1937.51,DC East,PO-10630
+Delta Resins,PP resin pellets,592.7,DC East,PO-10631
+BoxCo,Corrugated cartons,1126.01,Plant 1,
+TechSource,Laptop refresh,34527.89,DC East,PO-10633
+Delta Resins,PP resin pellets,758.57,DC East,
+Acme Steel,Hot rolled steel coil,6798.34,Plant 1,PO-10635
+Acme Steel,Hot rolled steel coil,24133.55,Plant 2,
+BearingWorld,Bearing and spare parts,2630.02,DC East,PO-10637
+Acme Steel,Hot rolled steel coil,4920.78,HQ,PO-10638
+RoadLink,Trucking LTL,4455.19,Plant 2,PO-10639
+CleanPro,Janitorial cleaning,1068.37,DC East,
+ToolMart,Hand tool,2224.72,DC East,PO-10641
+Polychem,Polymer additive,1541.81,DC East,
+CleanPro,Janitorial cleaning,1896.17,Plant 2,
+Acme Steel,Hot rolled steel coil,6725.94,Plant 2,PO-10644
+Acme Steel,Hot rolled steel coil,4719.77,DC East,PO-10645
+Summit Packaging,Pallet and packaging,2567.16,DC East,PO-10646
+Delta Resins,PP resin pellets,665.48,Plant 2,PO-10647
+Pioneer Tools,Pump spare,3460.16,DC East,
+Pioneer Tools,Pump spare,729.25,Plant 2,PO-10649
+TechSource,Laptop refresh,4248.47,HQ,PO-10650
+Polychem,Polymer additive,683.92,Plant 1,PO-10651
+ValveDirect,Valve maintenance kit,3554.46,HQ,PO-10652
+BoxCo,Corrugated cartons,549.53,HQ,PO-10653
+Delta Resins,PP resin pellets,1973.68,HQ,PO-10654
+TechSource,Laptop refresh,3388.31,Plant 2,PO-10655
+BoxCo,Corrugated cartons,4521.07,Plant 1,PO-10656
+Delta Resins,PP resin pellets,605.76,HQ,PO-10657
+Nordic Metals,Steel bar stock,4029.9,Plant 1,PO-10658
+PackRight,Stretch film,4800.87,Plant 2,PO-10659
+Orion Chemicals,Industrial chemical,2156.2,Plant 2,PO-10660
+CleanPro,Janitorial cleaning,6717.7,DC East,PO-10661
+TechSource,Laptop refresh,673.86,Plant 1,PO-10662
+LabelHub,Product labels,5142.94,DC East,PO-10663
+Orion Chemicals,Industrial chemical,1254.52,Plant 2,PO-10664
+Delta Resins,PP resin pellets,6238.33,DC East,PO-10665
+Acme Steel,Hot rolled steel coil,12870.43,Plant 1,PO-10666
+Acme Steel,Hot rolled steel coil,3266.22,HQ,PO-10667
+Delta Resins,PP resin pellets,1830.92,DC East,PO-10668
+Polychem,Polymer additive,4611.37,Plant 2,PO-10669
+BoxCo,Corrugated cartons,2094.8,HQ,PO-10670
+Acme Steel,Hot rolled steel coil,1795.81,Plant 1,
+Acme Steel,Hot rolled steel coil,15920.99,Plant 1,PO-10672
+Pioneer Tools,Pump spare,390.51,Plant 2,PO-10673
+FastFreight,Inbound freight,4887.74,Plant 1,PO-10674
+LabelHub,Product labels,8976.13,HQ,PO-10675
+Nordic Metals,Steel bar stock,6204.44,DC East,
+Delta Resins,PP resin pellets,1347.7,Plant 2,PO-10677
+PackRight,Stretch film,902.68,DC East,
+Acme Steel,Hot rolled steel coil,65853.34,Plant 1,PO-10679
+Acme Steel,Hot rolled steel coil,2943.94,Plant 1,
+BearingWorld,Bearing and spare parts,685.78,Plant 1,PO-10681
+BoxCo,Corrugated cartons,15213.1,Plant 1,PO-10682
+BoxCo,Corrugated cartons,9495.2,HQ,PO-10683
+Delta Resins,PP resin pellets,2010.59,Plant 1,PO-10684
+Delta Resins,PP resin pellets,8187.6,HQ,PO-10685
+LabelHub,Product labels,2275.14,Plant 1,PO-10686
+Summit Packaging,Pallet and packaging,2230.07,Plant 2,PO-10687
+Acme Steel,Hot rolled steel coil,377.47,DC East,PO-10688
+Delta Resins,PP resin pellets,14033.05,DC East,PO-10689
+Event Masters,Trade show event,749.07,Plant 1,
+Delta Resins,PP resin pellets,619.04,Plant 2,PO-10691
+TechSource,Laptop refresh,1731.96,DC East,PO-10692
+BearingWorld,Bearing and spare parts,1536.89,Plant 2,
+Acme Steel,Hot rolled steel coil,41186.06,Plant 1,PO-10694
+Polychem,Polymer additive,652.26,Plant 1,PO-10695
+Acme Steel,Hot rolled steel coil,4751.87,Plant 2,
+Delta Resins,PP resin pellets,4905.82,Plant 2,PO-10697
+Delta Resins,PP resin pellets,958.01,Plant 2,PO-10698
+ToolMart,Hand tool,3567.23,Plant 1,PO-10699
+Acme Steel,Hot rolled steel coil,13270.35,Plant 2,PO-10700
+Acme Steel,Hot rolled steel coil,2908.08,Plant 1,PO-10701
+Pioneer Tools,Pump spare,3815.94,DC East,PO-10702
+ToolMart,Hand tool,639.36,DC East,PO-10703
+Nordic Metals,Steel bar stock,406.71,DC East,PO-10704
+PackRight,Stretch film,1563.27,Plant 2,PO-10705
+Acme Steel,Hot rolled steel coil,3174.86,Plant 2,PO-10706
+Polychem,Polymer additive,4029.37,Plant 1,
+Vega Electronics,Monitor,2811.23,Plant 1,PO-10708
+Acme Steel,Hot rolled steel coil,2155.47,DC East,PO-10709
+Acme Steel,Hot rolled steel coil,2887.39,DC East,PO-10710
+PackRight,Stretch film,1978.58,HQ,PO-10711
+Nordic Metals,Steel bar stock,1149.72,DC East,
+CleanPro,Janitorial cleaning,2205.29,DC East,PO-10713
+Acme Steel,Hot rolled steel coil,2554.46,Plant 2,PO-10714
+Delta Resins,PP resin pellets,257.52,HQ,PO-10715
+Acme Steel,Hot rolled steel coil,303.2,Plant 2,
+Acme Steel,Hot rolled steel coil,2665.66,Plant 2,PO-10717
+FastFreight,Inbound freight,7549.82,Plant 2,PO-10718
+BoxCo,Corrugated cartons,3392.22,DC East,PO-10719
+CleanPro,Janitorial cleaning,1078.9,Plant 1,PO-10720
+TechSource,Laptop refresh,5386.29,Plant 2,PO-10721
+FastFreight,Inbound freight,3653.7,Plant 1,PO-10722
+Delta Resins,PP resin pellets,7249.38,DC East,PO-10723
+Orion Chemicals,Industrial chemical,2648.72,Plant 1,PO-10724
+ToolMart,Hand tool,2379.52,Plant 2,PO-10725
+LabelHub,Product labels,675.45,DC East,
+CleanPro,Janitorial cleaning,2051.86,DC East,PO-10727
+Acme Steel,Hot rolled steel coil,19512.33,Plant 1,PO-10728
+CleanPro,Janitorial cleaning,2151.71,HQ,PO-10729
+ToolMart,Hand tool,4913.77,Plant 1,PO-10730
+Summit Packaging,Pallet and packaging,4060.26,Plant 1,PO-10731
+Acme Steel,Hot rolled steel coil,1531.56,Plant 2,PO-10732
+LabelHub,Product labels,7188.11,Plant 2,PO-10733
+Grand Hotel,Hotel stay,1708.88,Plant 2,PO-10734
+TechSource,Laptop refresh,6151.7,DC East,PO-10735
+Nordic Metals,Steel bar stock,846.93,Plant 1,PO-10736
+Orion Chemicals,Industrial chemical,4208.17,DC East,PO-10737
+Summit Packaging,Pallet and packaging,2734.15,HQ,PO-10738
+Harbor Logistics,Warehouse handling,1262.34,Plant 2,
+BoxCo,Corrugated cartons,4187.25,Plant 2,PO-10740
+Orion Chemicals,Industrial chemical,1678.01,Plant 2,
+Acme Steel,Hot rolled steel coil,7434.88,HQ,PO-10742
+Delta Resins,PP resin pellets,1289.29,DC East,
+Polychem,Polymer additive,10380.22,HQ,PO-10744
+Nordic Metals,Steel bar stock,2122.65,Plant 2,PO-10745
+Delta Resins,PP resin pellets,2697.91,HQ,PO-10746
+Acme Steel,Hot rolled steel coil,365.47,Plant 2,PO-10747
+Acme Steel,Hot rolled steel coil,3833.5,Plant 2,PO-10748
+BoxCo,Corrugated cartons,824.26,HQ,
+Polychem,Polymer additive,3557.38,HQ,PO-10750
+Orion Chemicals,Industrial chemical,644.32,DC East,PO-10751
+Delta Resins,PP resin pellets,732.05,Plant 1,
+Delta Resins,PP resin pellets,928.35,Plant 1,PO-10753
+Delta Resins,PP resin pellets,3841.33,HQ,PO-10754
+Acme Steel,Hot rolled steel coil,13131.88,Plant 1,PO-10755
+FastFreight,Inbound freight,2191.4,HQ,PO-10756
+Delta Resins,PP resin pellets,731.26,DC East,
+CleanPro,Janitorial cleaning,6671.52,DC East,PO-10758
+TechSource,Laptop refresh,1113.87,Plant 2,PO-10759
+Acme Steel,Hot rolled steel coil,2076.35,Plant 1,PO-10760
+QuickShip,Courier shipping,3921.1,HQ,
+Delta Resins,PP resin pellets,4287.68,Plant 2,PO-10762
+Acme Steel,Hot rolled steel coil,7204.75,HQ,PO-10763
+Smith Advisory,Consulting engagement,1287.42,Plant 1,PO-10764
+CloudNine,SaaS license,1172.72,DC East,PO-10765
+Acme Steel,Hot rolled steel coil,4626.45,Plant 2,PO-10766
+Acme Steel,Hot rolled steel coil,7985.58,HQ,PO-10767
+BoxCo,Corrugated cartons,7630.6,DC East,PO-10768
+Event Masters,Trade show event,7771.65,Plant 1,PO-10769
+CleanPro,Janitorial cleaning,181.92,Plant 2,
+Acme Steel,Hot rolled steel coil,1450.61,Plant 1,PO-10771
+Delta Resins,PP resin pellets,7168.74,Plant 2,PO-10772
+CloudNine,SaaS license,3728.54,HQ,PO-10773
+Smith Advisory,Consulting engagement,4911.84,HQ,PO-10774
+Acme Steel,Hot rolled steel coil,7008.9,HQ,
+Delta Resins,PP resin pellets,2854.93,Plant 1,PO-10776
+Acme Steel,Hot rolled steel coil,3096.11,Plant 1,PO-10777
+Delta Resins,PP resin pellets,1179.51,DC East,
+FastFreight,Inbound freight,6499.32,HQ,PO-10779
+Acme Steel,Hot rolled steel coil,6395.61,Plant 2,PO-10780
+ValveDirect,Valve maintenance kit,1882.01,DC East,PO-10781
+ToolMart,Hand tool,5330.31,DC East,PO-10782
+Acme Steel,Hot rolled steel coil,3062.66,HQ,PO-10783
+Acme Steel,Hot rolled steel coil,4749.47,HQ,PO-10784
+Acme Steel,Hot rolled steel coil,1096.99,Plant 2,PO-10785
+Orion Chemicals,Industrial chemical,8555.56,HQ,PO-10786
+Acme Steel,Hot rolled steel coil,2545.13,Plant 1,PO-10787
+Acme Steel,Hot rolled steel coil,1916.78,Plant 2,
+Delta Resins,PP resin pellets,6120.45,Plant 2,PO-10789
+Orion Chemicals,Industrial chemical,2063.42,Plant 1,PO-10790
+Delta Resins,PP resin pellets,1083.28,HQ,PO-10791
+ValveDirect,Valve maintenance kit,6846.36,DC East,PO-10792
+Acme Steel,Hot rolled steel coil,2583.63,DC East,PO-10793
+BearingWorld,Bearing and spare parts,1978.93,Plant 1,PO-10794
+Acme Steel,Hot rolled steel coil,1885.57,Plant 2,
+Acme Steel,Hot rolled steel coil,11566.96,DC East,PO-10796
+Acme Steel,Hot rolled steel coil,30388.98,HQ,PO-10797
+TechSource,Laptop refresh,1319.89,DC East,PO-10798
+BoxCo,Corrugated cartons,879.93,DC East,

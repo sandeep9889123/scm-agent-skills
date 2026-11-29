@@ -1,0 +1,8 @@
+component,kind,qty,unit_rate
+Aluminum 6061 billet (kg),material,1.8,3.10
+Fasteners kit,material,1,0.85
+CNC machining (hours),machine,0.35,48.00
+Assembly labor (hours),labor,0.25,22.00
+Anodizing,other,1,1.40
+Packaging,material,1,0.60
+Inbound freight per unit,freight,1,0.75

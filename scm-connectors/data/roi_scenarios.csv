@@ -1,0 +1,4 @@
+scenario,annual_cases,minutes_baseline,minutes_with_ai,loaded_cost_per_hour,success_rate,error_rate_baseline,error_rate_with_ai,cost_per_error,build_cost,run_cost_per_case,annual_platform_cost
+low,40000,12,6,32,0.60,0.040,0.030,45,180000,0.35,30000
+base,60000,12,4,32,0.75,0.040,0.020,45,180000,0.30,30000
+high,80000,12,3,32,0.85,0.040,0.012,45,180000,0.25,30000

@@ -1,0 +1,30 @@
+{
+  "name": "scm-risk-intelligence",
+  "version": "1.0.0",
+  "description": "Supplier risk monitoring and cited commodity and supply market briefs.",
+  "author": {
+    "name": "Sandeep Kumar M",
+    "url": "https://github.com/sandeep9889123"
+  },
+  "homepage": "https://github.com/sandeep9889123/scm-agent-skills/tree/main/scm-risk-intelligence",
+  "repository": "https://github.com/sandeep9889123/scm-agent-skills",
+  "license": "MIT",
+  "keywords": [
+    "supply-chain",
+    "scm",
+    "supplier-risk",
+    "market-intelligence",
+    "commodities"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "SCM Risk and Market Intelligence",
+    "shortDescription": "Supplier risk monitoring and cited commodity and supply market briefs.",
+    "longDescription": "Supplier risk monitoring and cited commodity and supply market briefs.",
+    "developerName": "Sandeep Kumar M",
+    "category": "Business & Operations",
+    "defaultPrompt": [
+      "Use the supplier-risk-monitoring skill on this data."
+    ]
+  }
+}
